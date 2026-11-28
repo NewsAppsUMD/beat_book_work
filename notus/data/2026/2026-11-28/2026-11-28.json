@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "entry_count": 3,
+  "entry_count": 4,
   "entries": [
     {
       "title": "Capitals Surrender a Last-Minute Goal in a 3-2 Loss to Florida",
@@ -34,7 +34,18 @@
       "author": "The Associated Press",
       "id": "https://www.washingtonsun.com/us-news/united-fidelity-bank-seized-in-biggest-u-s-bank-failure-since-2024",
       "tags": []
+    },
+    {
+      "title": "5.0 Magnitude Earthquake Hits Southern California",
+      "link": "https://www.washingtonsun.com/us-news/5-0-magnitude-earthquake-hits-southern-california",
+      "published": "Sat, 28 Nov 2026 18:42:34 GMT",
+      "published_parsed": "2026-11-28T18:42:34",
+      "summary": "There are no reports of structural damage or injuries.",
+      "content": "<figure><img alt=\"Manhattan Beach California \" src=\"https://static.washingtonsun.com/dims4/default/2bdb749/2147483647/strip/false/crop/3000x2000+0+1/resize/1872x1248!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2F94%2F58%2F52b4bf3742d8900631da47121325%2Fap26318548428826.jpg\" /><figcaption>An earthquake struck near Manhattan Beach, California, on Saturday morning, just days after the region was hit by a strong storm. (Scott Strazzante/AP)</figcaption></figure>An earthquake with a preliminary 5.0 magnitude rating struck near a beach in Los Angeles County Saturday morning.<br /><br />The California Governor’s Office of Emergency Services is assessing any damages and urged people to be prepared for aftershocks, according to a post on <a href=\"https://x.com/Cal_OES/status/2126734173239116129\"><u>X</u></a>. The earthquake took place at 9:30 a.m. at a depth of more than 7 miles along the Manhattan Beach coast, according to the <a href=\"https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive\"><u>U.S. Geological Survey</u></a>.<br /><br />The <a href=\"https://lafd.org/alert/earthquake-mode-incident-11282026-inc0531\"><u>Los Angeles Fire Department</u></a> issued a statement saying no initial structural damage or injuries have been reported.<br /><br />A <a href=\"https://x.com/airlinevideos/status/2126731809543311456?s=20\"><u>Delta flight</u></a> arriving at the Los Angeles International Airport as the earthquake began was instructed to maneuver around it.<br />",
+      "author": "Jackie Llanos",
+      "id": "https://www.washingtonsun.com/us-news/5-0-magnitude-earthquake-hits-southern-california",
+      "tags": []
     }
   ],
-  "last_updated": "2026-11-28T18:04:51.745078"
+  "last_updated": "2026-11-28T21:03:19.235382"
 }
