@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "entry_count": 5,
+  "entry_count": 6,
   "entries": [
     {
       "title": "News Outlets Urge Judge to ‘Scrutinize’ Redactions in Ilhan Omar Case",
@@ -56,7 +56,18 @@
       "author": "The Associated Press",
       "id": "https://www.washingtonsun.com/whitehouse/trump-holds-his-first-call-with-the-israeli-opposition-leader",
       "tags": []
+    },
+    {
+      "title": "FAA Boss Gives First Full Breakdown of ‘Bad Installation’ Behind Ground Stop",
+      "link": "https://www.washingtonsun.com/congress/faa-aviation-transportation-bryan-bedford-congress-house-committee-testimony-ground-stop",
+      "published": "Tue, 01 Dec 2026 17:35:42 GMT",
+      "published_parsed": "2026-12-01T17:35:42",
+      "summary": "FAA Administrator Bryan Bedford has sought to use recent service interruptions as a “call to action” to modernize the nation’s decades-old air traffic system.",
+      "content": "<figure><img alt=\"Bryan Bedford \" src=\"https://static.washingtonsun.com/dims4/default/74ee95d/2147483647/strip/false/crop/5478x3652+0+0/resize/1872x1248!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2F97%2F1e64211d457daa84b86e9bb49b7c%2Fap26335610364059.jpg\" /><figcaption>Lawmakers widely acknowledged the need for FAA modernization, but pressed Bedford for setting a “moving target” of cost estimates for the overhaul. (Jose Luis Magana/AP)</figcaption></figure>FAA Administrator Bryan Bedford gave his first full breakdown of the nationwide ground stop that paralyzed U.S. air traffic two weeks ago, testifying to Congress that the problem began during a faulty router installation three weeks before the interruptions grounded flights.<br /><br />The <a href=\"https://www.washingtonsun.com/us-news/faa-nationwide-groundstop\"><u>network outage</u></a> stemmed from a “bad installation” and configuration in El Dorado, Arkansas, Bedford told lawmakers on the House Transportation and Infrastructure Committee Tuesday. He explained that a technician with L3Harris, which operates the FAA’s telecommunications network, failed to install a new network device on Oct. 21.<br /><br />The contractor returned on Nov. 13 and encountered an <a href=\"https://www.l3harris.com/newsroom/press-release/2026/11/l3harris-updated-statement-related-nov-13-ground-stop\"><u>incompatibility</u></a> between two different types of network routers that prevented the network from being configured properly.<br /><br />“He ultimately forced it through, which caused this configuration to create a cascading event on a backup copper line that created essentially a firestorm — a flooding of signaling across our network that, as it propagated and cascaded, showed up in our en route centers as communication data instability,” Bedford said.<br /><br />Bedford has sought to use the interruptions — which disrupted more than 18,000 flights and cost travelers more than $2 billion — as a “call to action” to modernize the nation’s decades-old air traffic system.<br /><br />Congress has already given the FAA a $12.5 billion “down payment” to replace physical infrastructure and equipment upgrades, including replacing aging copper telecom lines that date to the 1960s. In September, Bedford asked lawmakers for an additional $30 billion to modernize flight control systems. Just two days after the ground stop last month, he <a href=\"https://www.washingtonsun.com/us-news/faa-nationwide-groundstop\"><u>upped that ask</u></a> to $50 billion.<br /><br />Committee lawmakers widely acknowledged the need for modernization, but pressed Bedford for setting a “moving target” of cost estimates for the overhaul.<br /><br />Rep. Rick Larsen (D-Washington) called the change-up a “sudden and whiplash-inducing $50 billion request” and pointed to a <a href=\"https://www.gao.gov/products/gao-26-107992\"><u>September audit</u></a> by government watchdogs that found the FAA did not have a consolidated master plan for its system-wide upgrades, but rather “11,389 individual project schedules that are not integrated.”<br /><br />“What I am going to do is continue to beg you for money to fix this system,” Bedford said. “We can do this. We can build brand new air traffic control systems. We can build them at speed. We can build them at scale if we get the investment to do the work.”",
+      "author": "Gavin J. Quinton",
+      "id": "https://www.washingtonsun.com/congress/faa-aviation-transportation-bryan-bedford-congress-house-committee-testimony-ground-stop",
+      "tags": []
     }
   ],
-  "last_updated": "2026-12-01T15:05:02.020158"
+  "last_updated": "2026-12-01T18:07:02.674330"
 }
