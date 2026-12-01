@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "entry_count": 2,
+  "entry_count": 3,
   "entries": [
     {
       "title": "News Outlets Urge Judge to ‘Scrutinize’ Redactions in Ilhan Omar Case",
@@ -23,7 +23,18 @@
       "author": "Nicole Belcastro",
       "id": "https://www.washingtonsun.com/congress/congress-gop-leadership-pcsa-college-sports-bill",
       "tags": []
+    },
+    {
+      "title": "Wizards Fall to Hornets in Third Straight Loss, 115-103",
+      "link": "https://www.washingtonsun.com/sports/wizards/wizards-hornets-score-11-30-2026",
+      "published": "Tue, 01 Dec 2026 03:22:19 GMT",
+      "published_parsed": "2026-12-01T03:22:19",
+      "summary": "Washington has lost three straight and 11 of 14.",
+      "content": "<figure><img alt=\"Wizards Hornets Basketball\" src=\"https://static.washingtonsun.com/dims4/default/ba935ea/2147483647/strip/false/crop/6825x4550+0+1/resize/1872x1248!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2Fd0%2F36772aa245fa92f494f4f9d27613%2Fap26335038478038.jpg\" /><figcaption>Anthony Davis added 20 points and 10 rebounds for Washington. (Nell Redmond/AP)</figcaption></figure>CHARLOTTE, N.C. (AP) — Coby White made a season-high seven 3-pointers and scored 32 points on Monday night as the Charlotte Hornets beat Washington 115-103, spoiling the debut of interim Wizards coach Adam Caporn.<br /><br />Charlotte snapped a seven-game skid and won just its fifth game of the season.<br /><br />Washington <a href=\"https://apnews.com/article/wizards-brian-keefe-fired-8b480bc9b2af289bcb01113dec142f00\">fired Brian Keefe on Saturday night</a> following a blowout loss to Orlando, handing the team to Caporn, a 44-year-old Australian who also coaches his country's national team. On Sunday, Wizards president Michael Winger <a href=\"https://apnews.com/article/wizards-brian-keefe-fired-michael-winger-510171b3663c9e22d5d5a4e78d8128bf\">cited a lack of effort and accountability</a> as reasons for the move.<br /><br />But there was little immediate change for a Wizards team that has been uncompetitive in several defeats this season. Washington fell behind by 23 points late in the third quarter against the Hornets, who entered with the second-worst record in the Eastern Conference.<br /><br />Trae Young scored 26 points and Anthony Davis added 20 points and 10 rebounds for Washington, which has lost three straight and 11 of 14.<br /><br />Brandon Miller added 24 points for the Hornets, and Naz Reid had 16 points and 10 rebounds.",
+      "author": "The Associated Press",
+      "id": "https://www.washingtonsun.com/sports/wizards/wizards-hornets-score-11-30-2026",
+      "tags": []
     }
   ],
-  "last_updated": "2026-12-01T03:06:37.444721"
+  "last_updated": "2026-12-01T06:09:42.703724"
 }
