@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "entry_count": 3,
+  "entry_count": 4,
   "entries": [
     {
       "title": "Trump Extends an Olive Branch With Congratulatory Call to Schumer",
@@ -34,7 +34,18 @@
       "author": "Martin Austermuhle, Michael Brice-Saddler, Zara Norman",
       "id": "https://www.washingtonsun.com/metro-newsletter/subject-to-scrutiny",
       "tags": []
+    },
+    {
+      "title": "Trump Denies Reports That He’s Looking to Replace Hegseth",
+      "link": "https://www.washingtonsun.com/defense/trump-denies-reports-that-hes-looking-to-replace-hegseth",
+      "published": "Thu, 03 Dec 2026 14:01:31 GMT",
+      "published_parsed": "2026-12-03T14:01:31",
+      "summary": "The president wrote on Truth Social that he is “VERY HAPPY” with his defense secretary.",
+      "content": "<figure><img alt=\"President Donald Trump is greeted by Secretary of Defense Pete Hegseth.\" src=\"https://static.washingtonsun.com/dims4/default/41af034/2147483647/strip/false/crop/3548x2365+1+0/resize/1872x1248!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1d%2F51%2Ff88ee7554eb79acdd3e3f0746327%2Fap25273495720569.jpg\" /><figcaption>Trump said recent reports that he was exploring whether to replace Hegseth were “false and completely without merit.” (Evan Vucci/AP)</figcaption></figure>President Donald Trump denied recent reports that he is exploring plans to replace Defense Secretary Pete Hegseth, calling them “false and completely without merit” in <a href=\"https://truthsocial.com/@realDonaldTrump/117722534629698996\"><u>a Truth Social post</u></a> on Thursday.<br /><br />“I AM VERY HAPPY WITH THE JOB THAT PETE HEGSETH IS DOING!” Trump wrote.<br /><br /><i>This is a developing story and will be updated.</i>",
+      "author": "Michelle Del Rey",
+      "id": "https://www.washingtonsun.com/defense/trump-denies-reports-that-hes-looking-to-replace-hegseth",
+      "tags": []
     }
   ],
-  "last_updated": "2026-12-03T12:07:39.341648"
+  "last_updated": "2026-12-03T15:04:56.780066"
 }
