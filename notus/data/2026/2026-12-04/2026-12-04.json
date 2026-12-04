@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "entry_count": 1,
+  "entry_count": 2,
   "entries": [
     {
       "title": "U.S. Park Police Chase Ends in Crash After Officer-Involved Shooting",
@@ -12,7 +12,18 @@
       "author": "Justice Covert, Shamira Muhammad",
       "id": "https://www.washingtonsun.com/metro/dc/us-park-police-chase-crash-shooting-dc",
       "tags": []
+    },
+    {
+      "title": "A Big Debate About the Future of Conservatism Is Brewing. Finally.",
+      "link": "https://www.washingtonsun.com/perspectives/a-big-debate-about-the-future-of-conservatism-is-brewing-finally",
+      "published": "Fri, 04 Dec 2026 05:05:24 GMT",
+      "published_parsed": "2026-12-04T05:05:24",
+      "summary": "Here are seven principles that should prevail.",
+      "content": "",
+      "author": "",
+      "id": "https://www.washingtonsun.com/perspectives/a-big-debate-about-the-future-of-conservatism-is-brewing-finally",
+      "tags": []
     }
   ],
-  "last_updated": "2026-12-04T03:05:41.807942"
+  "last_updated": "2026-12-04T06:07:03.956656"
 }
