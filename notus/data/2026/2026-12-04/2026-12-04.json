@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "entry_count": 3,
+  "entry_count": 4,
   "entries": [
     {
       "title": "U.S. Park Police Chase Ends in Crash After Officer-Involved Shooting",
@@ -34,7 +34,18 @@
       "author": "Martin Austermuhle, Zara Norman",
       "id": "https://www.washingtonsun.com/metro-newsletter/jlgs-to-do-list",
       "tags": []
+    },
+    {
+      "title": "Milbank & Lewis Podcast: Huang’s Willful Blindness and Schumer's Fleeting Victory",
+      "link": "https://www.washingtonsun.com/perspectives/milbank-lewis-podcast-huangs-willful-blindness-and-schumers-fleeting-victory",
+      "published": "Fri, 04 Dec 2026 14:39:54 GMT",
+      "published_parsed": "2026-12-04T14:39:54",
+      "summary": "Plus, a conservative manifesto, Sean Duffy's idiocy and Joe Rogan is swearing off politics.",
+      "content": "",
+      "author": "",
+      "id": "https://www.washingtonsun.com/perspectives/milbank-lewis-podcast-huangs-willful-blindness-and-schumers-fleeting-victory",
+      "tags": []
     }
   ],
-  "last_updated": "2026-12-04T12:05:47.124010"
+  "last_updated": "2026-12-04T15:04:24.344679"
 }
