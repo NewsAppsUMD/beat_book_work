@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "entry_count": 6,
+  "entry_count": 7,
   "entries": [
     {
       "title": "U.S. Park Police Chase Ends in Crash After Officer-Involved Shooting",
@@ -67,7 +67,18 @@
       "author": "The Associated Press",
       "id": "https://www.washingtonsun.com/legal/supreme-court-wont-halt-firing-squad-execution-fort-hood-gunman-nidal-hasan",
       "tags": []
+    },
+    {
+      "title": "San Antonio Police Say an ICE Officer Shot Someone",
+      "link": "https://www.washingtonsun.com/immigration/san-antonio-police-ice-officer-shooting",
+      "published": "Fri, 04 Dec 2026 22:43:50 GMT",
+      "published_parsed": "2026-12-04T22:43:50",
+      "summary": "The fire department said it transported one person with a reported gunshot wound.",
+      "content": "<figure><img alt=\"Law enforcement officers work the scene after a shooting in San Antonio.\" src=\"https://static.washingtonsun.com/dims4/default/486a63f/2147483647/strip/false/crop/4396x2931+0+0/resize/1872x1248!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8c%2Fc6%2F33bab1d94fef9914634ab3e4defc%2Fice-shooting-san-antonio-26338794056252.jpg\" /><figcaption>The shooting took place at a shopping center. (Eric Gay/AP)</figcaption></figure><i>By Eric Gay and Tim Sullivan</i><br /><br />SAN ANTONIO — A person was shot by an ICE officer and taken to a hospital, authorities said Friday after the latest in a string of shootings since President Donald Trump launched a nationwide immigration crackdown after he returned to office.<br /><br />The man was shot in the torso by an ICE officer and is hospitalized in critical condition, San Antonio police said at a news conference.<br /><br />Law enforcement officers gathered at a strip shopping center in a commercial corridor in north San Antonio. Crime scene tape blocked off part of the parking lot.<br /><br />The San Antonio Fire Department said it transported one person with a reported gunshot wound.<br /><br />A brief police statement said its officers were not involved in the shooting, but provided security at the scene afterward. The statement gave no further details. Neither ICE nor the Department of Homeland Security immediately responded to requests for comment.<br /><br />ICE officers have killed at least five people in shootings since the crackdown began and injured roughly 10 more.<br /><br />Immigration authorities are under growing scrutiny after the shooting deaths of two U.S. citizens in Minneapolis early this year and amid an increasingly aggressive presence in American cities, with bystander videos regularly showing officers wrestling people on streetcorners, at airports and in grocery stores.<br /><br />San Antonio Mayor Gina Ortiz Jones said the city did not have a lot of details at this point but said that the city’s police department was not part of the shooting. She said immigration enforcement operations like the one that played out in the city Friday have to stop.<br /><br />“ICE has been acting in our community with impunity,” she said. “This has to stop. Our country deserves better than this.”<br /><br /><i>AP reporter Jamie Stengle contributed to this report from Dallas.</i>",
+      "author": "The Associated Press",
+      "id": "https://www.washingtonsun.com/immigration/san-antonio-police-ice-officer-shooting",
+      "tags": []
     }
   ],
-  "last_updated": "2026-12-04T21:03:36.046802"
+  "last_updated": "2026-12-05T00:10:26.253795"
 }
