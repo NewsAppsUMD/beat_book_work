@@ -12,6 +12,7 @@ dependencies = [
     "newspaper4k>=0.9.4.1",
     "requests>=2.32.5",
     "scikit-learn>=1.8.0",
+    "sentence-transformers>=6.3.0",
     "topica>=0.15.0",
 ]
 

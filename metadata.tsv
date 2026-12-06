@@ -1,0 +1,1474 @@
+entity	category	story_count	first_mention	last_mention
+West Virginia	places	75	2020-09-17	2026-11-13
+Mountain State Spotlight	organizations	28	2021-03-03	2026-11-13
+Charleston	places	19	2021-03-08	2026-05-17
+ProPublica	organizations	18	2020-09-17	2026-11-13
+U.S. Environmental Protection Agency	organizations	16	2020-12-04	2026-06-26
+West Virginia Department of Environmental Protection	organizations	16	2020-12-08	2026-09-19
+Department of Environmental Protection	organizations	15	2020-09-17	2025-12-06
+EPA	organizations	15	2021-12-22	2026-06-26
+Sierra Club	organizations	13	2020-12-04	2025-12-06
+Jim Justice	people	13	2020-09-17	2024-04-17
+Terry Fletcher	people	12	2021-12-21	2026-03-04
+Kentucky	places	12	2020-09-17	2026-08-05
+DuPont	organizations	11	2021-12-21	2026-09-19
+Environmental Protection Agency	organizations	11	2020-09-17	2026-05-30
+West Virginia Rivers Coalition	organizations	11	2020-12-08	2026-09-19
+Virginia	places	11	2020-09-17	2026-08-05
+DEP	organizations	10	2021-12-22	2026-07-09
+Appalachia	places	10	2020-12-08	2026-11-13
+Institute	places	10	2021-11-02	2026-05-30
+Kanawha Valley	places	10	2021-12-21	2026-08-13
+Congress	organizations	9	2021-12-12	2026-05-30
+Trump administration	organizations	9	2022-10-11	2026-09-19
+Union Carbide	organizations	9	2021-12-21	2026-04-22
+Ohio River	places	9	2021-12-22	2026-09-19
+Pennsylvania	places	9	2021-12-12	2026-01-13
+Biden administration	organizations	8	2021-12-21	2024-06-30
+House of Delegates	organizations	8	2021-03-08	2026-04-14
+Mine Safety and Health Administration	organizations	8	2022-06-21	2026-08-05
+Occupational Safety and Health Administration	organizations	8	2022-06-21	2026-08-13
+Ohio	places	8	2021-03-08	2026-04-14
+Earthjustice	organizations	7	2021-12-12	2024-12-19
+National Institute for Occupational Safety and Health	organizations	7	2022-06-21	2026-08-05
+OSHA	organizations	7	2023-03-06	2026-08-13
+West Virginia University	organizations	7	2021-03-08	2024-08-08
+WVDEP	organizations	7	2020-09-17	2026-06-26
+Donald Trump	people	7	2020-09-17	2026-08-13
+Alabama	places	7	2020-09-17	2024-12-09
+Kanawha County	places	7	2024-02-02	2026-08-13
+Monongalia	places	7	2021-03-08	2026-03-04
+Parkersburg	places	7	2023-05-02	2026-07-09
+Clean Air Act	laws_and_programs	6	2021-12-22	2026-05-30
+Clean Water Act	laws_and_programs	6	2020-09-17	2026-09-19
+Chemours Company	organizations	6	2021-03-08	2026-09-19
+Dow Chemical	organizations	6	2021-12-21	2024-12-19
+Freedom Industries	organizations	6	2021-03-08	2026-05-30
+NPR	organizations	6	2022-06-21	2026-08-05
+Jason Wandling	people	6	2022-04-04	2025-07-10
+India	places	6	2021-12-12	2024-11-19
+Tennessee	places	6	2020-09-17	2026-08-05
+United States	places	6	2021-12-12	2024-04-16
+Bipartisan Infrastructure Law	laws_and_programs	5	2023-05-02	2025-07-10
+HB	laws_and_programs	5	2024-02-02	2025-11-25
+Surface Mining Control and Reclamation Act	laws_and_programs	5	2021-12-12	2026-11-13
+Appalachian Voices	organizations	5	2021-12-12	2026-01-13
+Chemours	organizations	5	2024-02-02	2025-08-07
+Legislature	organizations	5	2023-12-01	2026-07-09
+MSHA	organizations	5	2022-11-30	2026-08-05
+OSMRE	organizations	5	2020-09-17	2026-11-13
+Pilgrim’s Pride	organizations	5	2024-06-05	2024-08-30
+Public Health Watch	organizations	5	2023-08-31	2026-08-05
+West Virginia Manufacturers Association	organizations	5	2021-03-08	2025-03-04
+White House	organizations	5	2023-08-31	2026-05-30
+Patrick Morrisey	people	5	2025-07-10	2026-07-09
+New York	places	5	2021-12-12	2026-04-22
+COVID-19	events	4	2021-03-08	2024-06-05
+Washington Works plant	infrastructure	4	2023-05-02	2025-08-07
+Infrastructure Investment and Jobs Act	laws_and_programs	4	2023-07-02	2026-01-13
+Blackjewel	organizations	4	2021-12-12	2023-12-01
+Diversified Energy Company	organizations	4	2024-02-07	2025-09-18
+Forbes	organizations	4	2020-09-17	2022-09-01
+Louisville Public Media	organizations	4	2023-08-31	2024-04-16
+Office of Surface Mining Reclamation and Enforcement	organizations	4	2020-09-17	2026-01-13
+PBS Frontline	organizations	4	2023-08-31	2024-04-16
+People Concerned About Chemical Safety	organizations	4	2023-09-18	2024-12-19
+ProPublica Local Reporting Network	organizations	4	2020-09-17	2021-03-12
+Senate	organizations	4	2022-04-04	2026-01-13
+Angie Rosser	people	4	2020-12-08	2025-03-20
+Biden	people	4	2021-12-21	2024-11-25
+Bill Bissett	people	4	2024-02-02	2025-03-04
+Howard Berkes	people	4	2023-08-31	2026-08-05
+Joe Biden	people	4	2022-09-01	2024-12-19
+Justin Hicks	people	4	2023-08-31	2026-08-05
+Maya Nye	people	4	2024-04-14	2026-05-30
+Scott Mandirola	people	4	2021-03-08	2025-03-20
+Cabell	places	4	2021-03-08	2026-03-04
+central Appalachia	places	4	2022-06-21	2026-08-05
+eastern Kentucky	places	4	2022-06-21	2023-12-01
+Hardy County	places	4	2024-06-05	2024-08-30
+Louisiana	places	4	2022-09-01	2024-11-25
+Moorefield	places	4	2024-06-05	2024-08-30
+Northern Panhandle	places	4	2020-12-08	2025-02-04
+Petersburg	places	4	2023-03-06	2024-06-06
+South Charleston	places	4	2021-11-02	2024-11-19
+southern coalfields	places	4	2024-08-08	2026-02-17
+Texas	places	4	2021-12-12	2024-11-25
+Tucker	places	4	2024-02-07	2024-08-30
+U.S.	places	4	2021-11-02	2024-06-05
+Wheeling	places	4	2024-03-05	2026-04-14
+Wood County	places	4	2025-05-30	2026-09-19
+Bhopal disaster	events	3	2021-12-21	2024-11-19
+Main Street	infrastructure	3	2024-06-05	2024-08-08
+Union Carbide plant	infrastructure	3	2021-12-21	2024-06-30
+Washington Works facility	infrastructure	3	2025-05-07	2026-06-26
+Washington Works site	infrastructure	3	2025-05-07	2025-08-07
+Aboveground Storage Tank Act	laws_and_programs	3	2025-03-20	2026-03-04
+SB	laws_and_programs	3	2024-02-07	2025-03-20
+Ames Goldsmith Catalyst Refiners	organizations	3	2026-04-22	2026-08-13
+Bluestone Coal Corp.	organizations	3	2020-09-17	2021-03-12
+Charleston Gazette-Mail	organizations	3	2020-12-08	2024-11-19
+Department of the Interior	organizations	3	2022-10-11	2023-10-20
+EQT Corporation	organizations	3	2024-02-07	2025-07-10
+Hardy County Commission	organizations	3	2024-06-05	2024-06-06
+Louisiana Environmental Action Network	organizations	3	2023-09-18	2024-11-25
+Marshall University	organizations	3	2022-09-06	2025-11-25
+NIOSH	organizations	3	2023-08-31	2026-08-05
+Ohio River Valley Institute	organizations	3	2023-10-20	2025-07-10
+Senate Energy, Industry and Mining Committee	organizations	3	2024-02-07	2024-08-30
+U.S. Chemical Safety and Hazard Investigation Board	organizations	3	2021-03-08	2026-08-13
+U.S. Department of Labor	organizations	3	2023-08-31	2026-05-17
+U.S. Forest Service	organizations	3	2020-12-08	2026-01-13
+University of Illinois Chicago	organizations	3	2023-08-31	2023-09-05
+University of North Carolina-Chapel Hill	organizations	3	2024-06-05	2024-06-06
+West Virginia Highlands Conservancy	organizations	3	2022-04-04	2025-12-06
+West Virginia Legislature	organizations	3	2021-03-03	2025-05-13
+Adrienne Lee	people	3	2023-09-01	2024-12-19
+Angela Stuesse	people	3	2024-06-05	2024-06-06
+Ben Bailey	people	3	2024-02-07	2025-09-10
+David Workman	people	3	2024-06-05	2024-06-06
+Evan Hansen	people	3	2021-03-08	2025-03-04
+Jay Justice	people	3	2020-12-04	2023-09-01
+Jennie Smith	people	3	2025-03-04	2026-06-26
+Joe Manchin	people	3	2021-12-12	2022-06-21
+Joseph R. Goodwin	people	3	2025-05-30	2026-06-26
+Lee Zeldin	people	3	2024-12-19	2025-05-13
+Randy Smith	people	3	2024-02-09	2024-08-30
+Roger Hanshaw	people	3	2021-03-08	2024-02-02
+Ted Boettner	people	3	2023-10-20	2025-07-10
+Belle	places	3	2024-02-02	2026-04-22
+Bluefield	places	3	2020-09-17	2023-04-26
+Central Appalachia	places	3	2021-03-08	2023-09-06
+China	places	3	2021-12-12	2023-07-02
+Eastern Panhandle	places	3	2023-05-02	2024-08-08
+Elk River	places	3	2025-03-20	2026-03-04
+Houston	places	3	2021-12-21	2024-04-14
+Illinois	places	3	2021-12-12	2026-01-13
+Indian Creek	places	3	2024-03-25	2025-09-10
+Logan County	places	3	2023-08-31	2026-02-17
+Louisville	places	3	2023-08-31	2025-05-30
+McDowell County	places	3	2020-12-04	2026-02-17
+Myanmar	places	3	2024-06-05	2024-08-30
+North Carolina	places	3	2021-12-12	2026-06-26
+Ohio River Valley	places	3	2024-06-30	2025-07-10
+Pikeville	places	3	2022-06-21	2023-08-31
+Puerto Rico	places	3	2021-12-12	2024-06-05
+South Carolina	places	3	2021-12-12	2024-06-05
+Wyoming County	places	3	2023-07-02	2025-09-10
+Blackjewel bankruptcy	events	2	2023-04-26	2023-12-01
+Civil War	events	2	2022-09-01	2023-07-02
+Elk River chemical spill	events	2	2025-03-20	2025-09-18
+Freedom Industries spill	events	2	2021-03-08	2026-04-22
+Institute leak	events	2	2024-06-30	2024-11-19
+legislative session	events	2	2022-04-04	2024-12-09
+Mountain State Spotlight	events	2	2023-09-18	2024-12-19
+public hearing	events	2	2024-02-02	2025-02-25
+State of the State address	events	2	2020-09-17	2021-12-21
+World War II	events	2	2021-12-21	2022-09-01
+Ames Goldsmith plant	infrastructure	2	2026-05-30	2026-08-13
+cook plant	infrastructure	2	2024-06-05	2024-06-06
+data center complex	infrastructure	2	2025-11-25	2025-12-06
+fresh plant	infrastructure	2	2024-06-05	2024-06-06
+Institute chemical plant	infrastructure	2	2024-11-19	2026-08-13
+Interstate 64	infrastructure	2	2021-12-21	2024-06-30
+Red Fox Mine	infrastructure	2	2020-09-17	2020-12-04
+Union Carbide facility	infrastructure	2	2024-11-25	2024-12-19
+bipartisan infrastructure bill	laws_and_programs	2	2021-12-12	2022-09-01
+Emergency Planning and Community Right-to-Know Act	laws_and_programs	2	2021-12-21	2021-12-22
+EPCRA	laws_and_programs	2	2021-12-21	2021-12-22
+Freedom of Information Act	laws_and_programs	2	2023-08-31	2024-03-05
+House Bill	laws_and_programs	2	2021-03-08	2023-03-06
+Inflation Reduction Act	laws_and_programs	2	2023-09-06	2025-02-15
+National Priorities List	laws_and_programs	2	2022-09-01	2024-04-17
+ProPublica’s Big Story newsletter	laws_and_programs	2	2020-12-04	2021-03-12
+Safe Drinking Water Act	laws_and_programs	2	2023-05-02	2025-05-13
+Superfund	laws_and_programs	2	2022-09-01	2024-04-17
+Superfund law	laws_and_programs	2	2025-05-07	2025-05-13
+West Virginia law	laws_and_programs	2	2024-12-09	2026-07-09
+AFL-CIO	organizations	2	2026-04-29	2026-05-17
+Alpha Natural Resources	organizations	2	2023-04-26	2023-12-01
+Ames Goldsmith	organizations	2	2026-04-22	2026-08-13
+Appalachian Citizens Law Center	organizations	2	2021-12-12	2022-06-21
+Bayer CropScience	organizations	2	2021-12-21	2024-11-19
+Black Lung Data and Resource Center	organizations	2	2023-08-31	2023-09-05
+Centers for Disease Control and Prevention	organizations	2	2023-09-05	2024-04-17
+Chemours Chemical Company	organizations	2	2025-05-30	2025-08-07
+Coal River Mountain Watch	organizations	2	2023-12-01	2024-06-30
+Coming Clean	organizations	2	2026-04-22	2026-05-30
+CSB	organizations	2	2026-05-30	2026-08-13
+Department of Labor	organizations	2	2022-06-21	2023-08-31
+Division of Air Quality	organizations	2	2023-09-06	2025-12-06
+DOJ	organizations	2	2021-03-12	2026-06-26
+Duke Energy	organizations	2	2020-12-08	2021-12-12
+Earthworks	organizations	2	2022-04-04	2024-03-05
+Energy and Environment Cabinet	organizations	2	2023-04-26	2023-04-26
+Federal Bureau of Land Management	organizations	2	2023-10-20	2025-02-15
+FEMA	organizations	2	2023-08-11	2026-04-14
+Greater-Birmingham Alliance to Stop Pollution	organizations	2	2022-09-01	2023-09-01
+Hardy County Emergency Ambulance Authority	organizations	2	2024-06-05	2024-06-05
+House	organizations	2	2022-04-04	2024-02-07
+House Energy and Manufacturing Committee	organizations	2	2021-03-08	2024-02-07
+House Energy and Public Works Committee	organizations	2	2025-03-04	2025-03-20
+Interior Department	organizations	2	2023-12-01	2026-11-13
+James River Coal	organizations	2	2021-12-12	2023-04-26
+Lexington Coal Company	organizations	2	2023-12-01	2026-11-13
+National Black Lung Association	organizations	2	2022-11-30	2024-04-16
+National Mining Association	organizations	2	2024-04-16	2026-08-05
+Natural Resources Defense Council	organizations	2	2025-02-04	2025-05-07
+New Beginnings Pulmonary Rehab	organizations	2	2023-08-31	2026-08-05
+Ohio Valley ReSource	organizations	2	2022-09-06	2024-04-16
+Packers Sanitation Services Incorporated	organizations	2	2024-06-05	2024-06-05
+Pierce Pre-Cooked Foods	organizations	2	2024-06-05	2024-06-05
+PSC	organizations	2	2023-08-11	2024-01-08
+PSSI	organizations	2	2024-06-05	2024-06-05
+QSI	organizations	2	2024-06-05	2024-06-05
+Quality, Service, Integrity	organizations	2	2024-06-05	2024-06-05
+Quintanilla Poultry	organizations	2	2024-06-05	2024-06-05
+Rhone-Poulenc	organizations	2	2021-12-21	2024-11-19
+Rockingham Poultry Marketing Collective	organizations	2	2024-06-05	2024-06-05
+Southern Environmental Law Center	organizations	2	2021-12-12	2023-09-01
+state Department of Environmental Protection	organizations	2	2020-12-04	2025-05-13
+Stone Mountain Health Services	organizations	2	2023-08-31	2026-08-05
+Tucker United	organizations	2	2025-11-25	2025-12-06
+U.S. Department of Justice	organizations	2	2021-03-12	2022-09-01
+U.S. Supreme Court	organizations	2	2020-12-08	2023-04-26
+University of Kentucky	organizations	2	2022-04-04	2022-11-30
+West Virginia Air Quality Board	organizations	2	2025-11-25	2025-12-06
+West Virginia American Water	organizations	2	2023-08-11	2024-11-19
+West Virginia Coal Association	organizations	2	2021-03-08	2021-12-21
+West Virginia DEP	organizations	2	2021-03-08	2024-12-09
+West Virginia Environmental Council	organizations	2	2025-02-25	2025-03-04
+West Virginia Land Trust	organizations	2	2020-09-17	2020-12-04
+West Virginia Public Service Commission	organizations	2	2021-12-22	2023-08-11
+West Virginia Sierra Club	organizations	2	2020-12-04	2023-09-06
+West Virginia State University	organizations	2	2021-12-21	2024-11-19
+West Virginia Surface Owners’ Rights Organization	organizations	2	2024-02-07	2025-07-10
+WLR Foods	organizations	2	2024-06-05	2024-06-05
+Yale University	organizations	2	2021-12-12	2022-10-11
+Adam Kron	people	2	2023-09-18	2024-04-14
+Alex Mierjeski	people	2	2021-12-21	2023-04-26
+Allen Siegler	people	2	2023-08-31	2024-04-16
+Ashley Burke	people	2	2024-04-16	2026-08-05
+Bill Clinton	people	2	2021-12-21	2022-09-01
+Bob Wise	people	2	2021-12-21	2023-12-01
+Brian Glasser	people	2	2024-02-07	2024-11-19
+Chris Williamson	people	2	2022-11-30	2024-04-16
+Daniel Linville	people	2	2023-08-11	2024-01-08
+David McMahon	people	2	2024-02-07	2025-07-10
+Debbie Berkowitz	people	2	2024-06-05	2024-06-05
+Del. Evan Hansen	people	2	2024-02-07	2025-09-18
+Doug Kris	people	2	2024-12-09	2025-07-10
+Dr. Brandon Crum	people	2	2023-08-31	2026-08-05
+Dr. Drew Harris	people	2	2023-08-31	2026-08-05
+Drew Galang	people	2	2025-07-10	2025-11-25
+Erik D. Olson	people	2	2025-05-07	2025-05-13
+Gene Boulware	people	2	2024-06-05	2024-06-05
+James Christian	people	2	2024-03-25	2025-09-10
+Jane Williams	people	2	2022-09-01	2023-09-01
+Jeff Hoops	people	2	2023-04-26	2023-12-01
+Jimmy Carter	people	2	2023-12-01	2026-11-13
+Joe Pizarchik	people	2	2023-07-02	2026-01-13
+John Tenerus	people	2	2024-06-05	2024-06-05
+Josh Sword	people	2	2026-04-29	2026-05-17
+Juan Quintanilla	people	2	2024-06-05	2024-06-05
+Karan Ireland	people	2	2020-12-04	2021-03-08
+Kayla Stump	people	2	2024-06-05	2024-06-05
+Kevin Law	people	2	2022-09-06	2024-08-08
+Marco	people	2	2024-06-05	2024-06-05
+Mary Varson Cromer	people	2	2021-12-12	2023-04-26
+María	people	2	2024-06-05	2024-06-05
+Mathew Sanders	people	2	2022-09-06	2025-10-29
+Michael Gerrard	people	2	2021-12-21	2024-06-30
+Michael McCawley	people	2	2021-03-08	2024-03-05
+Michael S. Regan	people	2	2021-12-21	2024-04-14
+Mike Becher	people	2	2025-11-25	2025-12-06
+Morgan King	people	2	2024-06-30	2025-02-25
+Naomi	people	2	2024-06-05	2024-06-05
+Pam Nixon	people	2	2021-12-21	2023-09-18
+Pat McGinley	people	2	2021-12-12	2023-12-01
+Peter Morgan	people	2	2023-04-26	2023-12-01
+Ronald Reagan	people	2	2021-12-21	2022-09-01
+Suzanne King	people	2	2024-02-02	2024-06-30
+Than Htay Maung	people	2	2024-06-05	2024-06-05
+Vonda Robinson	people	2	2022-11-30	2024-04-16
+William Ours	people	2	2024-06-05	2024-06-05
+Baton Rouge	places	2	2023-09-18	2024-04-14
+Berkeley County	places	2	2023-05-02	2023-08-11
+Bhopal	places	2	2024-06-30	2024-11-19
+Birmingham	places	2	2022-09-01	2023-09-01
+Cincinnati	places	2	2025-05-30	2026-09-19
+condado de Hardy	places	2	2024-06-05	2024-06-06
+Davis	places	2	2025-11-25	2025-12-06
+Delaware	places	2	2024-06-30	2025-02-25
+Eastern Kentucky	places	2	2021-12-12	2023-08-31
+El Salvador	places	2	2024-06-06	2024-08-30
+Eritrea	places	2	2024-06-05	2024-06-05
+Estados Unidos	places	2	2024-06-05	2024-06-06
+European Union	places	2	2021-12-12	2023-09-06
+Fayette County	places	2	2021-03-03	2026-02-17
+Follansbee	places	2	2023-09-06	2025-02-25
+Grant	places	2	2023-03-06	2024-06-06
+Harrison	places	2	2023-05-02	2024-02-09
+Honduras	places	2	2024-06-06	2024-08-30
+Indiana	places	2	2021-12-12	2023-09-01
+Jefferson County	places	2	2022-09-01	2025-05-07
+Kanawha	places	2	2022-04-04	2022-09-06
+Kanawha River	places	2	2021-12-21	2024-06-30
+Marion	places	2	2025-03-20	2026-03-04
+Mingo County	places	2	2023-12-01	2025-10-29
+Mississippi River	places	2	2023-09-18	2024-04-14
+Morgantown	places	2	2023-12-01	2024-06-06
+New Jersey	places	2	2023-09-06	2026-06-26
+New Orleans	places	2	2023-09-18	2024-04-14
+Ohio Valley	places	2	2020-09-17	2022-09-06
+Paden City	places	2	2024-03-05	2024-04-17
+Pittsburgh	places	2	2024-03-05	2024-12-09
+Potomac Highlands	places	2	2024-08-08	2024-08-30
+Preston	places	2	2021-03-03	2021-03-08
+Putnam	places	2	2021-03-08	2025-02-25
+Raleigh County	places	2	2023-08-31	2026-02-17
+Ravenswood	places	2	2023-05-02	2023-09-06
+Thomas	places	2	2025-11-25	2025-12-06
+Triadelphia	places	2	2025-10-29	2026-04-14
+Tucker County	places	2	2025-11-25	2025-12-06
+Virginia Occidental	places	2	2024-06-05	2024-06-06
+Weirton	places	2	2024-06-05	2024-06-05
+Wood	places	2	2021-03-08	2024-02-07
+Wyoming	places	2	2023-04-26	2026-02-17
+'85 flood	events	1	2025-10-29	2025-10-29
+4th U.S. Circuit Court of Appeals	events	1	2026-06-26	2026-06-26
+Ames fire	events	1	2026-07-09	2026-07-09
+April chemical leak	events	1	2026-08-13	2026-08-13
+black lung epidemic	events	1	2022-06-21	2022-06-21
+boil water notices	events	1	2025-03-20	2025-03-20
+class-action lawsuit	events	1	2024-12-09	2024-12-09
+class-action lawsuits	events	1	2025-05-07	2025-05-07
+climate change	events	1	2025-10-29	2025-10-29
+coal mine closures	events	1	2026-08-05	2026-08-05
+crisis local de vivienda asequible	events	1	2024-06-06	2024-06-06
+Duke Energy power plant spill	events	1	2021-12-12	2021-12-12
+EQT Gas Play	events	1	2024-03-05	2024-03-05
+final approval hearing	events	1	2024-12-09	2024-12-09
+flood	events	1	2026-04-14	2026-04-14
+Freedom Industries chemical spill	events	1	2021-03-08	2021-03-08
+general election	events	1	2021-03-12	2021-03-12
+hearing on its proposed silica rule	events	1	2023-08-31	2023-08-31
+inauguration	events	1	2025-02-15	2025-02-15
+January regular session	events	1	2023-08-11	2023-08-11
+Joint Flooding Committee	events	1	2022-09-06	2022-09-06
+July flooding	events	1	2022-09-06	2022-09-06
+June storms	events	1	2025-10-29	2025-10-29
+Kingston power plant disaster	events	1	2021-12-12	2021-12-12
+Legislative session	events	1	2026-04-14	2026-04-14
+mid-2000s high-profile lawsuit	events	1	2023-05-02	2023-05-02
+Moores Run Fire	events	1	2024-08-08	2024-08-08
+November hearing	events	1	2025-11-25	2025-11-25
+October	events	1	2020-12-08	2020-12-08
+October rally	events	1	2021-12-21	2021-12-21
+Persian Gulf War	events	1	2023-07-02	2023-07-02
+Russia invaded Ukraine	events	1	2024-03-05	2024-03-05
+spring fire season	events	1	2024-08-08	2024-08-08
+Trout Run Fire	events	1	2024-08-08	2024-08-08
+Tug Hill acquisition	events	1	2024-03-05	2024-03-05
+U.S. Immigration and Customs Enforcement raid	events	1	2024-06-05	2024-06-05
+United Nations climate talks	events	1	2021-12-12	2021-12-12
+violencia doméstica	events	1	2024-06-06	2024-06-06
+Waites Run Fire	events	1	2024-08-08	2024-08-08
+water distribution events	events	1	2025-03-20	2025-03-20
+World War I	events	1	2021-12-21	2021-12-21
+35th Avenue	infrastructure	1	2022-09-01	2022-09-01
+4-H camp	infrastructure	1	2024-03-05	2024-03-05
+aboveground tanks	infrastructure	1	2025-03-20	2025-03-20
+air stripper	infrastructure	1	2024-04-17	2024-04-17
+Allegheny Mountains	infrastructure	1	2024-06-05	2024-06-05
+Altivia site	infrastructure	1	2024-04-14	2024-04-14
+Ames Goldsmith Catalyst Refiners facility	infrastructure	1	2026-08-13	2026-08-13
+Ames Goldsmith facility	infrastructure	1	2026-08-13	2026-08-13
+Ames Shovel plant	infrastructure	1	2026-07-09	2026-07-09
+Atlantic Coast Pipeline	infrastructure	1	2020-12-08	2020-12-08
+Bayer Crop Science plant	infrastructure	1	2026-05-30	2026-05-30
+Bluestone Coke	infrastructure	1	2023-09-01	2023-09-01
+Camp Creek Road	infrastructure	1	2023-04-26	2023-04-26
+Cancer Alley	infrastructure	1	2023-09-18	2023-09-18
+Capitol	infrastructure	1	2021-03-08	2021-03-08
+Carver High School	infrastructure	1	2022-09-01	2022-09-01
+chemical plants	infrastructure	1	2022-10-11	2022-10-11
+Chemical Valley	infrastructure	1	2023-09-18	2023-09-18
+Chemours Company plant	infrastructure	1	2026-06-26	2026-06-26
+City Hall	infrastructure	1	2022-09-06	2022-09-06
+complejo de apartamentos	infrastructure	1	2024-06-06	2024-06-06
+Conner Run Dam	infrastructure	1	2021-12-22	2021-12-22
+Covestro chemical plant	infrastructure	1	2021-12-22	2021-12-22
+Crossings at the Great Cacapon	infrastructure	1	2024-08-08	2024-08-08
+Dolph Mine Fire	infrastructure	1	2021-12-12	2021-12-12
+DuPont chemical plant	infrastructure	1	2024-02-02	2024-02-02
+DuPont Plant	infrastructure	1	2026-04-22	2026-04-22
+DuPont’s Belle plant	infrastructure	1	2026-05-30	2026-05-30
+escuela primaria	infrastructure	1	2024-06-06	2024-06-06
+escuela secundaria	infrastructure	1	2024-06-06	2024-06-06
+Filmont landfill	infrastructure	1	2024-11-19	2024-11-19
+FLIR GF320	infrastructure	1	2024-03-05	2024-03-05
+Foresters	infrastructure	1	2023-04-26	2023-04-26
+Foresters No. 25 mine	infrastructure	1	2023-04-26	2023-04-26
+fábrica avícola de Pilgrim’s Pride	infrastructure	1	2024-06-06	2024-06-06
+Grand Patrician Resort	infrastructure	1	2023-04-26	2023-04-26
+Grandvue Park	infrastructure	1	2024-03-05	2024-03-05
+Greenbrier River	infrastructure	1	2025-10-29	2025-10-29
+Hardy County 4-H Camp	infrastructure	1	2024-08-08	2024-08-08
+Heritage Port Amphitheater	infrastructure	1	2025-07-10	2025-07-10
+Hunts Branch Mine	infrastructure	1	2023-04-26	2023-04-26
+Institute Plant	infrastructure	1	2026-04-22	2026-04-22
+Institute plant	infrastructure	1	2023-09-18	2023-09-18
+Kingston power plant	infrastructure	1	2021-12-12	2021-12-12
+Knobbs Creek	infrastructure	1	2025-10-29	2025-10-29
+lavandería del pueblo	infrastructure	1	2024-06-06	2024-06-06
+Leer Mine	infrastructure	1	2023-07-02	2023-07-02
+Leer South	infrastructure	1	2023-07-02	2023-07-02
+Marianna Slope Mine	infrastructure	1	2025-09-10	2025-09-10
+Methuselah	infrastructure	1	2024-01-08	2024-01-08
+Mining and Mineral Resources Building	infrastructure	1	2022-11-30	2022-11-30
+Mitchell plant	infrastructure	1	2021-12-22	2021-12-22
+Mitchell Power Plant	infrastructure	1	2021-12-22	2021-12-22
+Moorefield Pilgrim’s Pride factory	infrastructure	1	2024-08-30	2024-08-30
+Morris Creek	infrastructure	1	2025-02-25	2025-02-25
+Mountain Valley Pipeline	infrastructure	1	2020-12-08	2020-12-08
+Mountaineer Highway	infrastructure	1	2024-03-05	2024-03-05
+mountaintop removal sites	infrastructure	1	2022-10-11	2022-10-11
+MVP	infrastructure	1	2020-12-08	2020-12-08
+National Mine Health and Safety Academy	infrastructure	1	2023-08-31	2023-08-31
+natural gas plant	infrastructure	1	2025-11-25	2025-11-25
+off-grid natural gas power plant	infrastructure	1	2025-12-06	2025-12-06
+Old Forge Borehole	infrastructure	1	2021-12-12	2021-12-12
+Paden City High School football field	infrastructure	1	2024-04-17	2024-04-17
+parque del pueblo	infrastructure	1	2024-06-06	2024-06-06
+Pigeon Creek	infrastructure	1	2025-10-29	2025-10-29
+Pikeville United Medical Clinic	infrastructure	1	2022-06-21	2022-06-21
+Pilgrim’s housing	infrastructure	1	2024-06-06	2024-06-06
+Pilgrim’s Pride chicken plant	infrastructure	1	2024-08-30	2024-08-30
+Pilgrim’s Pride factory	infrastructure	1	2024-06-06	2024-06-06
+Pilgrim’s Pride slaughterhouse and prepared foods processing facility	infrastructure	1	2024-08-30	2024-08-30
+pilot facility	infrastructure	1	2022-04-04	2022-04-04
+Pinnacle mine	infrastructure	1	2025-09-10	2025-09-10
+Pinnacle Mining Complex	infrastructure	1	2024-03-25	2024-03-25
+planta de cocinados	infrastructure	1	2024-06-05	2024-06-05
+planta de procesamiento en Moorefield	infrastructure	1	2024-06-06	2024-06-06
+planta fresca	infrastructure	1	2024-06-05	2024-06-05
+Point Pleasant Road	infrastructure	1	2023-09-06	2023-09-06
+Potomac River’s South Branch	infrastructure	1	2024-06-05	2024-06-05
+prepared foods plant	infrastructure	1	2024-06-05	2024-06-05
+Robert C. Byrd U.S. Courthouse	infrastructure	1	2025-05-30	2025-05-30
+Route 16	infrastructure	1	2024-03-25	2024-03-25
+Route 2	infrastructure	1	2021-12-22	2021-12-22
+Route 40	infrastructure	1	2026-04-14	2026-04-14
+Sago Mine	infrastructure	1	2023-07-02	2023-07-02
+Sizemore Pad	infrastructure	1	2024-03-05	2024-03-05
+slaughterhouse	infrastructure	1	2024-06-05	2024-06-05
+South Charleston landfill	infrastructure	1	2024-11-19	2024-11-19
+Stanton Energy Center	infrastructure	1	2021-12-12	2021-12-12
+state Route 2	infrastructure	1	2023-09-06	2023-09-06
+Stone Mountain black lung clinics	infrastructure	1	2026-08-05	2026-08-05
+strip mines	infrastructure	1	2022-10-11	2022-10-11
+Surface Mining Information System	infrastructure	1	2023-04-26	2023-04-26
+Trout Run Road	infrastructure	1	2024-08-08	2024-08-08
+Twilight complex	infrastructure	1	2023-12-01	2023-12-01
+Twilight mining complex	infrastructure	1	2026-11-13	2026-11-13
+Twilight Mountaintop Removal Mine	infrastructure	1	2023-12-01	2023-12-01
+Tygart Valley River	infrastructure	1	2023-07-02	2023-07-02
+U.S. 40	infrastructure	1	2026-04-14	2026-04-14
+U.S. District Court in Roanoke	infrastructure	1	2021-03-12	2021-03-12
+U.S. Highway 50	infrastructure	1	2023-07-02	2023-07-02
+Union Carbide power plant	infrastructure	1	2024-02-02	2024-02-02
+Union Carbide/Dow plant	infrastructure	1	2021-11-02	2021-11-02
+Washington Works Plant	infrastructure	1	2026-09-19	2026-09-19
+water treatment plant	infrastructure	1	2024-04-17	2024-04-17
+Wertz airfield	infrastructure	1	2021-12-21	2021-12-21
+Wertz airport	infrastructure	1	2021-12-21	2021-12-21
+West Virginia Risk Explorer	infrastructure	1	2025-10-29	2025-10-29
+$70 million grant program	laws_and_programs	1	2024-01-08	2024-01-08
+Abandoned Mine Land fund	laws_and_programs	1	2021-12-12	2021-12-12
+Abandoned Mine Land funding	laws_and_programs	1	2026-01-13	2026-01-13
+Above Ground Storage Tank Act	laws_and_programs	1	2021-03-08	2021-03-08
+AML fund	laws_and_programs	1	2026-01-13	2026-01-13
+April Consent Order	laws_and_programs	1	2025-05-07	2025-05-07
+ayuda alimentaria	laws_and_programs	1	2024-06-06	2024-06-06
+Bevill amendment	laws_and_programs	1	2021-12-12	2021-12-12
+Black Lung Disability Trust Fund	laws_and_programs	1	2022-06-21	2022-06-21
+Build Back Better Act	laws_and_programs	1	2022-06-21	2022-06-21
+Build Back Better legislation	laws_and_programs	1	2021-12-21	2021-12-21
+Cancer Alley	laws_and_programs	1	2024-04-14	2024-04-14
+Chapter 11	laws_and_programs	1	2023-04-26	2023-04-26
+Chapter 22	laws_and_programs	1	2023-04-26	2023-04-26
+civil contingency fund	laws_and_programs	1	2026-04-14	2026-04-14
+Clean Air Act Amendments	laws_and_programs	1	2023-09-01	2023-09-01
+Clean Air Act Amendments of	laws_and_programs	1	2021-12-12	2021-12-12
+coal dust rule	laws_and_programs	1	2023-09-05	2023-09-05
+community air monitoring programs	laws_and_programs	1	2024-02-02	2024-02-02
+Community Wildfire Protection Plans	laws_and_programs	1	2024-08-08	2024-08-08
+contemporaneous reclamation	laws_and_programs	1	2021-12-12	2021-12-12
+Coyote Control Program	laws_and_programs	1	2021-03-03	2021-03-03
+deliberate intent	laws_and_programs	1	2023-03-06	2023-03-06
+DEP’s latest annual ambient air monitoring plan and report	laws_and_programs	1	2024-02-02	2024-02-02
+ecocide	laws_and_programs	1	2021-12-12	2021-12-12
+emissions detection program	laws_and_programs	1	2024-02-09	2024-02-09
+EPA Superfund site	laws_and_programs	1	2021-12-22	2021-12-22
+EPA’s Coal Combustion Residuals Rule	laws_and_programs	1	2021-12-12	2021-12-12
+federal black lung benefits system	laws_and_programs	1	2023-08-31	2023-08-31
+federal black lung trust fund	laws_and_programs	1	2026-08-05	2026-08-05
+federal law	laws_and_programs	1	2025-09-10	2025-09-10
+Federal Register	laws_and_programs	1	2024-12-19	2024-12-19
+FEMA Disaster Declaration	laws_and_programs	1	2026-04-14	2026-04-14
+fire insurance surcharge tax	laws_and_programs	1	2024-08-08	2024-08-08
+flood building regulations	laws_and_programs	1	2025-10-29	2025-10-29
+Flood Resiliency Fund	laws_and_programs	1	2026-04-14	2026-04-14
+infrastructure law	laws_and_programs	1	2022-10-11	2022-10-11
+infrastructure legislation	laws_and_programs	1	2021-12-21	2021-12-21
+Lead and Copper Rule	laws_and_programs	1	2025-02-04	2025-02-04
+Medical Waste Act	laws_and_programs	1	2023-09-06	2023-09-06
+Mine Safety and Health Act	laws_and_programs	1	2026-08-05	2026-08-05
+MSHA’s rule proposal	laws_and_programs	1	2023-09-05	2023-09-05
+Occupational Safety and Health Act	laws_and_programs	1	2026-05-17	2026-05-17
+orden de emergencia	laws_and_programs	1	2024-06-06	2024-06-06
+orden de protección	laws_and_programs	1	2024-06-06	2024-06-06
+Orphan Oil and Gas Well Prevention Act	laws_and_programs	1	2024-02-07	2024-02-07
+OSHA recordable injury rate	laws_and_programs	1	2024-06-05	2024-06-05
+OSMRE	laws_and_programs	1	2023-12-01	2023-12-01
+Paris Agreement	laws_and_programs	1	2021-12-12	2021-12-12
+PFAS Protection Act	laws_and_programs	1	2023-05-02	2023-05-02
+PPP loans	laws_and_programs	1	2022-09-01	2022-09-01
+programa de vivienda de la empresa	laws_and_programs	1	2024-06-06	2024-06-06
+Project	laws_and_programs	1	2024-12-19	2024-12-19
+proposed silica rule	laws_and_programs	1	2023-08-31	2023-08-31
+Protecting America’s Workers Act	laws_and_programs	1	2026-05-17	2026-05-17
+Rainy Day Fund	laws_and_programs	1	2026-02-17	2026-02-17
+Risk Management Program rules	laws_and_programs	1	2026-05-30	2026-05-30
+Senate Bill	laws_and_programs	1	2026-03-04	2026-03-04
+Senate Bill 61	laws_and_programs	1	2021-03-03	2021-03-03
+severance taxes	laws_and_programs	1	2022-04-04	2022-04-04
+silica dust regulation	laws_and_programs	1	2024-04-16	2024-04-16
+silica standard	laws_and_programs	1	2023-09-05	2023-09-05
+state flood resiliency plan	laws_and_programs	1	2026-04-14	2026-04-14
+state law	laws_and_programs	1	2024-12-09	2024-12-09
+Statewide Flood Protection Plan	laws_and_programs	1	2022-09-06	2022-09-06
+state’s fire code	laws_and_programs	1	2026-07-09	2026-07-09
+state’s flood plan	laws_and_programs	1	2025-10-29	2025-10-29
+Sueño Americano	laws_and_programs	1	2024-06-06	2024-06-06
+Surface Mining Control and Reclamation Act of	laws_and_programs	1	2023-12-01	2023-12-01
+The Big Ask	laws_and_programs	1	2022-09-01	2022-09-01
+toxic release inventory	laws_and_programs	1	2021-12-22	2021-12-22
+water discharge permit	laws_and_programs	1	2026-06-26	2026-06-26
+water pollution discharge permit	laws_and_programs	1	2026-06-26	2026-06-26
+West Virginia Integrated Predation Management Program	laws_and_programs	1	2021-03-03	2021-03-03
+West Virginia’s black lung benefits program	laws_and_programs	1	2023-08-31	2023-08-31
+West Virginia’s well-plugging regulations	laws_and_programs	1	2024-12-09	2024-12-09
+workers compensation laws	laws_and_programs	1	2023-03-06	2023-03-06
+4th U.S. Circuit Court of Appeals	organizations	1	2020-12-08	2020-12-08
+ACCCI	organizations	1	2023-09-01	2023-09-01
+ACLC	organizations	1	2022-06-21	2022-06-21
+Allegheny Wood Products	organizations	1	2023-03-06	2023-03-06
+Alpha Metallurgical Resources	organizations	1	2024-03-25	2024-03-25
+America Amplified	organizations	1	2022-06-21	2022-06-21
+American Chemistry Council	organizations	1	2021-03-08	2021-03-08
+American Coke and Coal Chemicals Institute	organizations	1	2023-09-01	2023-09-01
+American Electric Power	organizations	1	2021-12-22	2021-12-22
+American Journal of Public Health	organizations	1	2022-06-21	2022-06-21
+American Journal of Respiratory and Critical Care Medicine	organizations	1	2026-08-05	2026-08-05
+American Petroleum Institute	organizations	1	2024-03-05	2024-03-05
+American Thoracic Society	organizations	1	2022-06-21	2022-06-21
+Appalachia + Mid-South Newsroom	organizations	1	2026-08-05	2026-08-05
+Appalachian Bible College	organizations	1	2023-04-26	2023-04-26
+Arch Coal	organizations	1	2023-04-26	2023-04-26
+Arch Resources	organizations	1	2023-07-02	2023-07-02
+Army Corps of Engineers	organizations	1	2020-12-08	2020-12-08
+Aventis	organizations	1	2024-11-19	2024-11-19
+Bailey & Glasser	organizations	1	2024-12-09	2024-12-09
+Bailey and Glasser	organizations	1	2024-02-07	2024-02-07
+Band Box	organizations	1	2024-04-17	2024-04-17
+Barbour County Chamber of Commerce	organizations	1	2023-07-02	2023-07-02
+Bayer Crop Science	organizations	1	2026-05-30	2026-05-30
+Bayer Crop Sciences	organizations	1	2026-04-22	2026-04-22
+Berkeley County Public Service Water District	organizations	1	2023-08-11	2023-08-11
+Bethel Baptist Church	organizations	1	2022-09-01	2022-09-01
+Big Green Scholarship Foundation	organizations	1	2023-04-26	2023-04-26
+Birmingham Business Alliance	organizations	1	2022-09-01	2022-09-01
+Birmingham Post-Herald	organizations	1	2022-09-01	2022-09-01
+Black Lung Association	organizations	1	2022-06-21	2022-06-21
+Bluestone	organizations	1	2023-09-01	2023-09-01
+Bluestone Coke	organizations	1	2022-09-01	2022-09-01
+Bluestone Health Center	organizations	1	2023-08-31	2023-08-31
+Bluestone Resources	organizations	1	2024-03-25	2024-03-25
+Bordas and Bordas	organizations	1	2024-03-05	2024-03-05
+Boston University	organizations	1	2025-05-30	2025-05-30
+Brooks Run South Mining, LLC	organizations	1	2025-09-10	2025-09-10
+Bureau of Business and Economic Research	organizations	1	2023-07-02	2023-07-02
+Cabin Creek Health Clinic	organizations	1	2022-06-21	2022-06-21
+Capon Valley Volunteer Fire Department	organizations	1	2024-08-08	2024-08-08
+CDC	organizations	1	2024-03-05	2024-03-05
+Center for Disease Control and Prevention	organizations	1	2022-06-21	2022-06-21
+Center for Energy and Sustainable Development	organizations	1	2021-12-22	2021-12-22
+Center for Environmental Systems Engineering	organizations	1	2021-12-12	2021-12-12
+CH2M Hill	organizations	1	2024-11-19	2024-11-19
+Charleston Gazette	organizations	1	2021-12-21	2021-12-21
+Chemical Safety and Hazard Investigation Board	organizations	1	2026-05-30	2026-05-30
+Clearwater Investments	organizations	1	2023-04-26	2023-04-26
+Clendenin fire stations	organizations	1	2025-10-29	2025-10-29
+Climate Reality Project	organizations	1	2024-06-30	2024-06-30
+Columbia Law School	organizations	1	2024-06-30	2024-06-30
+Columbia University	organizations	1	2021-12-21	2021-12-21
+Congressional Research Service	organizations	1	2022-04-04	2022-04-04
+Cool Ridge Flat Top Public Service District	organizations	1	2025-02-04	2025-02-04
+Courtland Company	organizations	1	2024-11-19	2024-11-19
+Covestro	organizations	1	2021-12-22	2021-12-22
+Dedupe.io	organizations	1	2023-04-26	2023-04-26
+Delbarton Volunteer Fire Department	organizations	1	2025-10-29	2025-10-29
+Departamento de Vivienda y Desarrollo Urbano de EE. UU.	organizations	1	2024-06-06	2024-06-06
+Department of Health and Human Resources	organizations	1	2023-05-02	2023-05-02
+Department of Health and Human Services	organizations	1	2023-09-06	2023-09-06
+Department of Labor’s Inspector General office	organizations	1	2022-11-30	2022-11-30
+DEP’s Office of Oil and Gas	organizations	1	2021-03-08	2021-03-08
+DHHR	organizations	1	2023-09-06	2023-09-06
+Dispatches	organizations	1	2023-12-01	2023-12-01
+Diversified Energy Corporation	organizations	1	2024-12-09	2024-12-09
+Division of Forestry	organizations	1	2024-08-08	2024-08-08
+Division of Water	organizations	1	2022-09-06	2022-09-06
+DOI	organizations	1	2022-10-11	2022-10-11
+Dominion Energy	organizations	1	2020-12-08	2020-12-08
+Dow	organizations	1	2024-11-19	2024-11-19
+Drummond	organizations	1	2022-09-01	2022-09-01
+Duke University	organizations	1	2021-12-12	2021-12-12
+E&E News	organizations	1	2020-12-08	2020-12-08
+Eastern Action	organizations	1	2024-06-06	2024-06-06
+Eastern Regional Family Resource Network	organizations	1	2024-06-06	2024-06-06
+Economic Policy Institute	organizations	1	2026-05-17	2026-05-17
+Empire Green Generation	organizations	1	2023-09-06	2023-09-06
+Environmental Integrity Project	organizations	1	2021-12-12	2021-12-12
+EPA’s Office of the Inspector General	organizations	1	2023-09-18	2023-09-18
+EQT	organizations	1	2024-03-05	2024-03-05
+ERP Compliant Coke	organizations	1	2022-09-01	2022-09-01
+ERP Environmental Fund	organizations	1	2023-12-01	2023-12-01
+Exxon	organizations	1	2023-04-26	2023-04-26
+Facebook	organizations	1	2026-04-14	2026-04-14
+Federal Emergency Management Agency	organizations	1	2025-10-29	2025-10-29
+Federal Register	organizations	1	2024-04-16	2024-04-16
+Fire Marshal’s Office	organizations	1	2026-07-09	2026-07-09
+Friends of the Cheat	organizations	1	2026-01-13	2026-01-13
+From Below	organizations	1	2026-02-17	2026-02-17
+FRONTLINE	organizations	1	2026-08-05	2026-08-05
+Frontline	organizations	1	2022-06-21	2022-06-21
+Fundamental Data LLC	organizations	1	2025-12-06	2025-12-06
+Fundamental Data, LLC	organizations	1	2025-11-25	2025-11-25
+GAO	organizations	1	2026-11-13	2026-11-13
+Gas and Oil Association of West Virginia	organizations	1	2026-03-04	2026-03-04
+GASP	organizations	1	2023-09-01	2023-09-01
+George Washington National Forest	organizations	1	2024-08-08	2024-08-08
+Global Energy Monitor	organizations	1	2023-07-02	2023-07-02
+Governor’s Office	organizations	1	2025-07-10	2025-07-10
+Greenbrier Resort	organizations	1	2020-09-17	2020-09-17
+Hardy County Rod and Gun Club	organizations	1	2024-08-30	2024-08-30
+Hardy County School District	organizations	1	2024-06-06	2024-06-06
+Hardy County Schools	organizations	1	2024-08-30	2024-08-30
+Herald-Dispatch	organizations	1	2023-04-26	2023-04-26
+House Agriculture and Natural Resources Committee	organizations	1	2021-03-03	2021-03-03
+House Energy Committee	organizations	1	2025-07-10	2025-07-10
+House Finance Committee	organizations	1	2021-03-03	2021-03-03
+House Health and Human Resources Committee	organizations	1	2021-03-08	2021-03-08
+House Health Committee	organizations	1	2021-03-08	2021-03-08
+House Judiciary Committee	organizations	1	2021-03-08	2021-03-08
+House Natural Resources Committee	organizations	1	2026-11-13	2026-11-13
+House of Representatives	organizations	1	2025-02-04	2025-02-04
+House’s Committee on Infrastructure and Technology	organizations	1	2024-01-08	2024-01-08
+Hubbard Brook Experimental Forest	organizations	1	2021-12-12	2021-12-12
+Hundred Fire Department	organizations	1	2025-10-29	2025-10-29
+Hundred Volunteer Fire Department	organizations	1	2025-10-29	2025-10-29
+ICE	organizations	1	2024-06-05	2024-06-05
+Inside Climate News	organizations	1	2026-01-13	2026-01-13
+Internal Revenue Service	organizations	1	2023-04-26	2023-04-26
+International Criminal Court	organizations	1	2021-12-12	2021-12-12
+Interstate Oil and Gas Compact Commission	organizations	1	2021-03-08	2021-03-08
+Jackson Kelly	organizations	1	2024-03-25	2024-03-25
+Jefferson County Board of Health	organizations	1	2023-09-01	2023-09-01
+Jefferson County Department of Health	organizations	1	2022-09-01	2022-09-01
+Joint Committee on Energy and Public Works	organizations	1	2025-09-18	2025-09-18
+Joint Standing Committee on Technology and Infrastructure	organizations	1	2023-08-11	2023-08-11
+Justice Department	organizations	1	2021-12-21	2021-12-21
+Justice Department’s Environmental and Natural Resources Division	organizations	1	2026-06-26	2026-06-26
+Kanawha County Emergency Management	organizations	1	2026-04-22	2026-04-22
+Kansas Geological Survey	organizations	1	2022-04-04	2022-04-04
+Kentucky Energy and Environment Cabinet	organizations	1	2021-12-12	2021-12-12
+Kentucky Geological Survey	organizations	1	2022-09-06	2022-09-06
+Kentucky Public Radio	organizations	1	2026-08-05	2026-08-05
+Kentucky River Area Development District	organizations	1	2022-09-06	2022-09-06
+Kroger	organizations	1	2024-06-05	2024-06-05
+Kroll	organizations	1	2024-12-09	2024-12-09
+Ku Klux Klan	organizations	1	2022-09-01	2022-09-01
+La Administración de Salud y Seguridad Ocupacional	organizations	1	2024-06-05	2024-06-05
+Labor Department	organizations	1	2026-08-05	2026-08-05
+Lackawanna River Corridor Association	organizations	1	2021-12-12	2021-12-12
+League of Conservation Voters	organizations	1	2024-12-19	2024-12-19
+Lexington Coal	organizations	1	2023-04-26	2023-04-26
+Little Peeps	organizations	1	2024-06-06	2024-06-06
+Local Reporting Network	organizations	1	2023-12-01	2023-12-01
+Lubeck Public Water District	organizations	1	2025-05-30	2025-05-30
+Marlinton fire department	organizations	1	2025-10-29	2025-10-29
+Marlinton fire station	organizations	1	2025-10-29	2025-10-29
+Massey Energy	organizations	1	2020-09-17	2020-09-17
+Mathias Community Center	organizations	1	2024-08-30	2024-08-30
+Mettiki coal	organizations	1	2024-08-30	2024-08-30
+Monsanto	organizations	1	2021-12-21	2021-12-21
+Moody and Associates	organizations	1	2023-07-02	2023-07-02
+Moorefield Examiner	organizations	1	2024-06-05	2024-06-05
+Morris Creek Watershed Association	organizations	1	2025-02-25	2025-02-25
+Mountain State Justice	organizations	1	2024-06-06	2024-06-06
+NASA	organizations	1	2021-12-21	2021-12-21
+National Agricultural Statistics Service	organizations	1	2021-03-03	2021-03-03
+National Clean Air Team	organizations	1	2023-09-01	2023-09-01
+National Energy Technology Laboratory	organizations	1	2022-04-04	2022-04-04
+National Fire Protection Association	organizations	1	2023-08-11	2023-08-11
+National Institute of Occupational Safety and Health	organizations	1	2024-03-05	2024-03-05
+National Resource Defense Council	organizations	1	2025-05-13	2025-05-13
+National Science Foundation	organizations	1	2021-12-12	2021-12-12
+National Transportation Safety Board	organizations	1	2026-05-30	2026-05-30
+National Wildlife Federation	organizations	1	2021-12-21	2021-12-21
+NBA	organizations	1	2021-12-21	2021-12-21
+New River Health Clinic	organizations	1	2023-08-31	2023-08-31
+Next Level Energy	organizations	1	2024-02-09	2024-02-09
+NMA	organizations	1	2026-08-05	2026-08-05
+Norfolk & Southern Railroad	organizations	1	2023-04-26	2023-04-26
+Northampton Generating Co.	organizations	1	2021-12-12	2021-12-12
+NRDC	organizations	1	2025-02-04	2025-02-04
+Obama administration	organizations	1	2022-10-11	2022-10-11
+Office of Environmental Equity	organizations	1	2021-12-21	2021-12-21
+Office of Environmental Health Services	organizations	1	2023-09-06	2023-09-06
+Office of Environmental Justice	organizations	1	2021-12-21	2021-12-21
+Office of Inspector General	organizations	1	2021-12-21	2021-12-21
+Office of Oil and Gas	organizations	1	2023-10-20	2023-10-20
+Office of Special Reclamation	organizations	1	2025-09-10	2025-09-10
+Office of Surface Mining and Reclamation	organizations	1	2023-07-02	2023-07-02
+Office of Surface Mining and Reclamation Enforcement	organizations	1	2022-10-11	2022-10-11
+Office of Surface Mining, Reclamation and Enforcement	organizations	1	2026-11-13	2026-11-13
+Office of the Inspector General	organizations	1	2022-06-21	2022-06-21
+Office of the State Fire Marshal	organizations	1	2026-07-09	2026-07-09
+Ohio Valley Environmental Advocates	organizations	1	2024-06-30	2024-06-30
+Ohio Valley Environmental Coalition	organizations	1	2020-09-17	2020-09-17
+Ohio Valley Mutual Aid	organizations	1	2026-04-14	2026-04-14
+Ohio Valley Resource	organizations	1	2022-11-30	2022-11-30
+Orlando Utilities Commission	organizations	1	2021-12-12	2021-12-12
+Oxford Institute for Energy Studies	organizations	1	2023-09-06	2023-09-06
+Parkersburg South High	organizations	1	2023-05-02	2023-05-02
+Patriot Coal	organizations	1	2023-04-26	2023-04-26
+Peabody Energy	organizations	1	2023-04-26	2023-04-26
+Pennsylvania Department of Environmental Protection	organizations	1	2026-01-13	2026-01-13
+Pennsylvania State University	organizations	1	2024-03-05	2024-03-05
+People Concerned About MIC	organizations	1	2021-12-21	2021-12-21
+Peoples Cartage	organizations	1	2026-07-09	2026-07-09
+Pew Charitable Trusts	organizations	1	2025-10-29	2025-10-29
+Pilgrim’s	organizations	1	2024-06-06	2024-06-06
+Pinn MC Wind Down Co.	organizations	1	2024-03-25	2024-03-25
+Pinnacle Coal	organizations	1	2023-07-02	2023-07-02
+Pinnacle Mining	organizations	1	2025-09-10	2025-09-10
+Pinnacle Mining Company	organizations	1	2024-03-25	2024-03-25
+Pinnacle Mining Complex	organizations	1	2025-09-10	2025-09-10
+Potomac Valley Transit Authority	organizations	1	2024-06-06	2024-06-06
+Public Justice	organizations	1	2026-06-26	2026-06-26
+Public Service Commission	organizations	1	2024-01-08	2024-01-08
+PublicSource	organizations	1	2024-03-05	2024-03-05
+Pulitzer Center	organizations	1	2024-03-05	2024-03-05
+Rainelle fire stations	organizations	1	2025-10-29	2025-10-29
+Report for America	organizations	1	2024-03-05	2024-03-05
+Revelation	organizations	1	2021-12-12	2021-12-12
+Riverstone Holdings	organizations	1	2023-04-26	2023-04-26
+S&P Global Market Intelligence	organizations	1	2023-04-26	2023-04-26
+Sabin Center for Climate Change Law	organizations	1	2024-06-30	2024-06-30
+Safe Water Initiative	organizations	1	2025-02-04	2025-02-04
+Securities and Exchange Commission	organizations	1	2023-07-02	2023-07-02
+Senate Energy Committee	organizations	1	2025-03-20	2025-03-20
+Senate’s Energy, Industry and Mining Committee	organizations	1	2024-06-30	2024-06-30
+Servicio de Inmigración y Control de Aduanas de EE.UU.	organizations	1	2024-06-05	2024-06-05
+Sloss Furnaces	organizations	1	2022-09-01	2022-09-01
+Sloss Industries Corporation	organizations	1	2022-09-01	2022-09-01
+Sloss-Sheffield Steel & Iron Company	organizations	1	2022-09-01	2022-09-01
+Southern Coal Corp.	organizations	1	2021-03-12	2021-03-12
+Southern Coal Corporation	organizations	1	2020-09-17	2020-09-17
+Southern WV Coyote Hunters	organizations	1	2021-03-03	2021-03-03
+Stanford Law Review	organizations	1	2023-04-26	2023-04-26
+state Air Quality Board	organizations	1	2021-12-21	2021-12-21
+state Department of Health	organizations	1	2025-09-10	2025-09-10
+State Division of Forestry	organizations	1	2024-08-08	2024-08-08
+state health department	organizations	1	2025-02-04	2025-02-04
+State Resiliency Office	organizations	1	2022-09-06	2022-09-06
+state Senate	organizations	1	2021-03-08	2021-03-08
+state Supreme Court	organizations	1	2023-03-06	2023-03-06
+Stop Ecocide Foundation	organizations	1	2021-12-12	2021-12-12
+Syracuse University	organizations	1	2021-12-12	2021-12-12
+Taft Stettinius & Hollister	organizations	1	2023-05-02	2023-05-02
+Taylor & Mulder	organizations	1	2023-12-01	2023-12-01
+Taylor County Circuit Court	organizations	1	2023-07-02	2023-07-02
+Tennessee Valley Authority	organizations	1	2021-12-12	2021-12-12
+The Chemours Company	organizations	1	2026-06-26	2026-06-26
+The Intercept	organizations	1	2021-12-21	2021-12-21
+The Pew Charitable Trusts	organizations	1	2022-09-06	2022-09-06
+The Saturday Evening Post	organizations	1	2021-12-21	2021-12-21
+Thunder Mountain Environmental Services	organizations	1	2023-09-06	2023-09-06
+Triadelphia Fire	organizations	1	2025-10-29	2025-10-29
+Triadelphia United Methodist Church	organizations	1	2026-04-14	2026-04-14
+Triadelphia Volunteer Fire Department	organizations	1	2026-04-14	2026-04-14
+Tug Hill	organizations	1	2024-03-05	2024-03-05
+U.S. Army	organizations	1	2023-07-02	2023-07-02
+U.S. Army Corps of Engineers	organizations	1	2021-12-12	2021-12-12
+U.S. Bureau of Labor Statistics	organizations	1	2026-08-05	2026-08-05
+U.S. Chemical Safety Board	organizations	1	2026-05-17	2026-05-17
+U.S. Coal	organizations	1	2023-04-26	2023-04-26
+U.S. Court of Appeals for the D.C. Circuit	organizations	1	2025-05-13	2025-05-13
+U.S. Department of Energy	organizations	1	2022-04-04	2022-04-04
+U.S. District Court	organizations	1	2020-12-04	2020-12-04
+U.S. District Judge	organizations	1	2026-06-26	2026-06-26
+U.S. EPA	organizations	1	2025-05-07	2025-05-07
+U.S. General Accounting Office	organizations	1	2021-12-21	2021-12-21
+U.S. Geological Survey	organizations	1	2023-05-02	2023-05-02
+U.S. Government Accountability Office	organizations	1	2026-11-13	2026-11-13
+U.S. House of Representatives	organizations	1	2026-01-13	2026-01-13
+U.S. Justice Department	organizations	1	2025-05-13	2025-05-13
+U.S. Mine Safety and Health Administration	organizations	1	2023-09-05	2023-09-05
+U.S. Office of Surface Mining Reclamation and Enforcement	organizations	1	2023-07-02	2023-07-02
+U.S. Office of Surface Mining, Reclamation, and Enforcement	organizations	1	2025-09-10	2025-09-10
+U.S. Pipe	organizations	1	2022-09-01	2022-09-01
+U.S. Treasury	organizations	1	2026-08-05	2026-08-05
+Union of Concerned Scientists	organizations	1	2023-07-02	2023-07-02
+United Bank	organizations	1	2023-04-26	2023-04-26
+United Church of Christ’s Commission for Racial Justice	organizations	1	2021-12-21	2021-12-21
+United Coal	organizations	1	2023-04-26	2023-04-26
+United Medical Group	organizations	1	2023-08-31	2023-08-31
+United Mine Workers of America	organizations	1	2024-04-16	2024-04-16
+United Nations	organizations	1	2021-12-12	2021-12-12
+University of Chicago	organizations	1	2023-04-26	2023-04-26
+University of Illinois at Chicago	organizations	1	2022-06-21	2022-06-21
+University of New Mexico School of Medicine	organizations	1	2026-08-05	2026-08-05
+University of Pikeville	organizations	1	2023-04-26	2023-04-26
+University of Virginia	organizations	1	2023-08-31	2023-08-31
+US BioTek Laboratories	organizations	1	2024-03-05	2024-03-05
+US Methanol	organizations	1	2021-12-21	2021-12-21
+USDA	organizations	1	2021-03-03	2021-03-03
+Virginia Tech University	organizations	1	2022-11-30	2022-11-30
+Wake Forest University	organizations	1	2022-09-01	2022-09-01
+Walter Coke	organizations	1	2022-09-01	2022-09-01
+Washington Works	organizations	1	2023-05-02	2023-05-02
+Water Research Institute	organizations	1	2022-04-04	2022-04-04
+West Virginia Chamber of Commerce	organizations	1	2021-03-08	2021-03-08
+West Virginia Citizen Action Group	organizations	1	2025-02-25	2025-02-25
+West Virginia Department of Health and Human Resources	organizations	1	2024-03-05	2024-03-05
+West Virginia Floodplain Managers Association	organizations	1	2025-10-29	2025-10-29
+West Virginia Geological and Economic Survey	organizations	1	2023-10-20	2023-10-20
+West Virginia Geological Survey	organizations	1	2024-02-07	2024-02-07
+West Virginia GIS Technical Center	organizations	1	2025-10-29	2025-10-29
+West Virginia Manufacturers	organizations	1	2025-03-04	2025-03-04
+West Virginia Municipal Water Quality Association	organizations	1	2023-08-11	2023-08-11
+West Virginia State Capitol	organizations	1	2026-02-17	2026-02-17
+West Virginia State Volunteer Firemen’s Association	organizations	1	2024-08-08	2024-08-08
+West Virginia University College of Law	organizations	1	2021-12-22	2021-12-22
+West Virginia’s Department of Environmental Protection	organizations	1	2025-02-15	2025-02-15
+Western Pennsylvania Coalition for Abandoned Mine Reclamation	organizations	1	2026-01-13	2026-01-13
+Wheeling Water	organizations	1	2025-02-04	2025-02-04
+Williams	organizations	1	2021-12-22	2021-12-22
+WMFE public radio	organizations	1	2021-12-12	2021-12-12
+Workforce West Virginia	organizations	1	2023-03-06	2023-03-06
+WV DEP	organizations	1	2024-11-19	2024-11-19
+WV Rivers	organizations	1	2025-03-20	2025-03-20
+WV Rivers Coalition	organizations	1	2026-03-04	2026-03-04
+WVU	organizations	1	2023-05-02	2023-05-02
+WVU School of Public Health	organizations	1	2023-05-02	2023-05-02
+Wyoming County Health Department	organizations	1	2025-09-10	2025-09-10
+Aaron Mintzes	people	1	2022-04-04	2022-04-04
+Abby Tennant	people	1	2024-03-05	2024-03-05
+Abraham Lincoln	people	1	2023-07-02	2023-07-02
+Adam Gustafson	people	1	2026-06-26	2026-06-26
+Adelle	people	1	2023-09-06	2023-09-06
+Aileen Curfman	people	1	2023-05-02	2023-05-02
+Aimee Cross	people	1	2026-09-19	2026-09-19
+Al Shaw	people	1	2021-12-21	2021-12-21
+Alan Truitt	people	1	2022-09-01	2022-09-01
+Alex Mooney	people	1	2021-12-21	2021-12-21
+Allen Collins	people	1	2024-06-06	2024-06-06
+Amanda Petrucci	people	1	2021-12-22	2021-12-22
+Amanda Pitzer	people	1	2026-01-13	2026-01-13
+Amber Combs	people	1	2023-04-26	2023-04-26
+Amy Green	people	1	2021-12-12	2021-12-12
+Andy Malinoski	people	1	2024-08-08	2024-08-08
+Andy McAllister	people	1	2026-01-13	2026-01-13
+Ann Ali	people	1	2024-08-08	2024-08-08
+Anthony Jenkins	people	1	2024-11-19	2024-11-19
+António Guterres	people	1	2021-12-12	2021-12-12
+Ashley Bunch	people	1	2026-02-17	2026-02-17
+Ashlie Howard	people	1	2026-04-14	2026-04-14
+Austin Caperton	people	1	2020-09-17	2020-09-17
+Autumn Crowe	people	1	2025-08-07	2025-08-07
+Ava Kofman	people	1	2021-12-21	2021-12-21
+Barack Obama	people	1	2021-12-21	2021-12-21
+Ben Queen	people	1	2024-02-09	2024-02-09
+Ben Ware	people	1	2026-09-19	2026-09-19
+Benjamin A. Kahn	people	1	2023-04-26	2023-04-26
+Benjamin Brown	people	1	2025-10-29	2025-10-29
+Bernie McGurl	people	1	2021-12-12	2021-12-12
+Betsy Orndoff-Sayers	people	1	2024-08-08	2024-08-08
+Bill Anderson	people	1	2021-03-08	2021-03-08
+Bill Haneberg	people	1	2022-09-06	2022-09-06
+Bill Smith	people	1	2021-12-12	2021-12-12
+Bobby Hughes	people	1	2026-01-13	2026-01-13
+Brad Davis	people	1	2026-02-17	2026-02-17
+Brandi Jenkins	people	1	2022-09-01	2022-09-01
+Brandon Crum	people	1	2022-06-21	2022-06-21
+Brian Bradley	people	1	2021-12-12	2021-12-12
+Brooklyn Kennedy	people	1	2024-03-05	2024-03-05
+Bryan Fennell	people	1	2023-09-06	2023-09-06
+Bryan Harris	people	1	2024-03-05	2024-03-05
+Bryan Ward	people	1	2024-08-30	2024-08-30
+C.W. Sigman	people	1	2026-04-22	2026-04-22
+Caleb Hanna	people	1	2022-09-06	2022-09-06
+Carter Bevins	people	1	2022-09-06	2022-09-06
+Cassie Olszewski	people	1	2024-06-30	2024-06-30
+Catherine Boston	people	1	2025-05-30	2025-05-30
+Cecil Matney Jr.	people	1	2023-08-31	2023-08-31
+Cecil Roberts	people	1	2024-04-16	2024-04-16
+Celeste Monforton	people	1	2026-08-05	2026-08-05
+Chad Lovejoy	people	1	2021-03-08	2021-03-08
+Chandler Swope	people	1	2022-09-06	2022-09-06
+Charles	people	1	2022-09-01	2022-09-01
+Charles Driscoll	people	1	2021-12-12	2021-12-12
+Charles Haden II	people	1	2023-12-01	2023-12-01
+Charles Strickland	people	1	2022-10-11	2022-10-11
+Charles “Rusty” Justice	people	1	2021-12-12	2021-12-12
+Chris Payne	people	1	2021-03-03	2021-03-03
+Chris Rose	people	1	2025-03-20	2025-03-20
+Christina Day	people	1	2024-03-25	2024-03-25
+Christopher Concert	people	1	2021-12-12	2021-12-12
+Christopher Williamson	people	1	2023-08-31	2023-08-31
+Chuck Crookshanks	people	1	2023-05-02	2023-05-02
+Chuck Foley	people	1	2023-07-02	2023-07-02
+Chuck Stewart	people	1	2022-09-01	2022-09-01
+Cindy Dotson	people	1	2023-10-20	2023-10-20
+Cindy Rank	people	1	2022-04-04	2022-04-04
+Clark Williams-Derry	people	1	2023-04-26	2023-04-26
+Clay Riley	people	1	2023-05-02	2023-05-02
+Colin Ross	people	1	2026-02-17	2026-02-17
+Craig Blair	people	1	2023-12-01	2023-12-01
+Dakota Day	people	1	2024-03-25	2024-03-25
+Daniel Lupton	people	1	2023-12-01	2023-12-01
+Danny Johnson	people	1	2023-08-31	2023-08-31
+Danny Smith	people	1	2023-08-31	2023-08-31
+Dave McCormick	people	1	2026-01-13	2026-01-13
+Dave Sypolt	people	1	2021-03-03	2021-03-03
+Dave Weaver	people	1	2025-10-29	2025-10-29
+David A. Faber	people	1	2020-09-17	2020-09-17
+David Adkins	people	1	2023-03-06	2023-03-06
+David Ailor	people	1	2023-09-01	2023-09-01
+David Bissett	people	1	2023-04-26	2023-04-26
+David Dobson	people	1	2026-09-19	2026-09-19
+David Patterson	people	1	2025-10-29	2025-10-29
+David Yaussy	people	1	2025-03-04	2025-03-04
+David Zatezalo	people	1	2022-06-21	2022-06-21
+Deb Haaland	people	1	2022-10-11	2022-10-11
+Debbie	people	1	2023-08-31	2023-08-31
+Debbie Johnson	people	1	2024-04-16	2024-04-16
+Debbie Wills	people	1	2022-06-21	2022-06-21
+Del. Adam Vance	people	1	2026-02-17	2026-02-17
+Del. Anitra Hamliton	people	1	2026-02-17	2026-02-17
+Del. Bill Anderson	people	1	2024-02-07	2024-02-07
+Del. David Green	people	1	2026-02-17	2026-02-17
+Delaney Rauscher Adams	people	1	2024-03-05	2024-03-05
+Dennis Fisher	people	1	2023-07-02	2023-07-02
+Dennis Hill	people	1	2024-06-06	2024-06-06
+Derek Swope	people	1	2024-03-25	2024-03-25
+Derek Teaney	people	1	2020-12-08	2020-12-08
+Dia Kennedy	people	1	2024-03-05	2024-03-05
+Diego	people	1	2021-12-12	2021-12-12
+Donna Willis	people	1	2021-12-21	2021-12-21
+Doug Conklin	people	1	2024-03-05	2024-03-05
+Doug Hammell	people	1	2024-03-05	2024-03-05
+Dr. Akshay Sood	people	1	2026-08-05	2026-08-05
+Dr. Alan Ducatman	people	1	2023-05-02	2023-05-02
+Dr. Martin Luther King Jr.	people	1	2022-09-01	2022-09-01
+Dr. Ranajit Sahu	people	1	2025-11-25	2025-11-25
+Dr. Robert Cohen	people	1	2022-06-21	2022-06-21
+Dr. Ron Sahu	people	1	2025-12-06	2025-12-06
+Dr. Scott Laney	people	1	2026-08-05	2026-08-05
+Duke	people	1	2023-08-11	2023-08-11
+Earl Dotter	people	1	2026-08-05	2026-08-05
+Earl Lloyd	people	1	2021-12-21	2021-12-21
+Ed Maguire	people	1	2021-12-21	2021-12-21
+Emily Bernhardt	people	1	2021-12-12	2021-12-12
+Emily Sarver	people	1	2022-11-30	2022-11-30
+Eric	people	1	2021-12-21	2021-12-21
+Eric Dixon	people	1	2021-12-12	2021-12-12
+Eric Jarrell	people	1	2024-08-08	2024-08-08
+Eric Tarr	people	1	2025-02-25	2025-02-25
+Erik Groth	people	1	2022-09-01	2022-09-01
+Erika Pérez	people	1	2024-06-06	2024-06-06
+Evan Jenkins	people	1	2023-03-06	2023-03-06
+Franek Hasiuk	people	1	2022-04-04	2022-04-04
+Frank Holleman	people	1	2021-12-12	2021-12-12
+Frank Rocchio	people	1	2024-06-30	2024-06-30
+Fred Shuttlesworth	people	1	2022-09-01	2022-09-01
+Gail	people	1	2021-12-21	2021-12-21
+Gary Howell	people	1	2022-04-04	2022-04-04
+Gene Likens	people	1	2021-12-12	2021-12-12
+Geoff Foster	people	1	2021-03-08	2021-03-08
+George H. W. Bush	people	1	2022-09-01	2022-09-01
+George H.W. Bush	people	1	2021-12-21	2021-12-21
+George Sibley	people	1	2020-12-08	2020-12-08
+George Wallace	people	1	2022-09-01	2022-09-01
+Giovanni Rocco	people	1	2023-12-01	2023-12-01
+Glen Conrad	people	1	2021-03-12	2021-03-12
+Greg Hollabaugh	people	1	2024-03-05	2024-03-05
+Greg Hott	people	1	2024-08-08	2024-08-08
+Greg Welter	people	1	2025-05-07	2025-05-07
+Hank Asbill	people	1	2022-09-01	2022-09-01
+Hannah Spencer	people	1	2024-04-17	2024-04-17
+Harold Ward	people	1	2025-07-10	2025-07-10
+Harry Deitzler	people	1	2023-05-02	2023-05-02
+Harvey Silas	people	1	2024-06-30	2024-06-30
+Heather Sprouse	people	1	2023-09-06	2023-09-06
+Hector	people	1	2024-06-05	2024-06-05
+Heidi Flynn	people	1	2024-08-08	2024-08-08
+Henry Ligier	people	1	2023-09-06	2023-09-06
+Henry Zielinski	people	1	2021-12-12	2021-12-12
+Hunter Mullens	people	1	2023-07-02	2023-07-02
+Héctor	people	1	2024-06-05	2024-06-05
+Jack Spadaro	people	1	2023-07-02	2023-07-02
+Jake Frye	people	1	2026-02-17	2026-02-17
+James Hollingsworth	people	1	2025-05-30	2025-05-30
+James Tharp	people	1	2024-08-08	2024-08-08
+James Van Nostrand	people	1	2021-12-22	2021-12-22
+James Vercell Seal	people	1	2022-09-01	2022-09-01
+James Walls	people	1	2025-05-30	2025-05-30
+James Withers Sloss	people	1	2022-09-01	2022-09-01
+Jason Bostic	people	1	2021-03-08	2021-03-08
+Jason Goff	people	1	2026-09-19	2026-09-19
+Jason Howanitz	people	1	2022-09-01	2022-09-01
+Jay Taylor	people	1	2024-08-30	2024-08-30
+Jeff Fritz	people	1	2024-06-30	2024-06-30
+Jeff Landis	people	1	2024-06-30	2024-06-30
+Jeffrey Jr.	people	1	2023-04-26	2023-04-26
+Jennifer Schlezinger	people	1	2025-05-30	2025-05-30
+Jennifer Strawderman	people	1	2024-06-06	2024-06-06
+Jeremy	people	1	2023-04-26	2023-04-26
+Jeremy Hoops	people	1	2023-12-01	2023-12-01
+Jeremy Lilly	people	1	2021-03-03	2021-03-03
+Jerry	people	1	2022-10-11	2022-10-11
+Jerry Coleman	people	1	2022-06-21	2022-06-21
+Jerry Williams	people	1	2025-12-06	2025-12-06
+Jess Bishop	people	1	2026-08-05	2026-08-05
+Jess Loizeaux	people	1	2025-08-07	2025-08-07
+Jim Hecker	people	1	2026-06-26	2026-06-26
+Jim Kotcon	people	1	2023-09-06	2023-09-06
+Jim Nestor	people	1	2023-07-02	2023-07-02
+Jimmy Smith	people	1	2022-09-01	2022-09-01
+Joanna Kuhn	people	1	2024-06-06	2024-06-06
+Joe Eddy	people	1	2026-04-14	2026-04-14
+Joey Garcia	people	1	2025-03-20	2025-03-20
+John Bailey	people	1	2024-12-09	2024-12-09
+John Bresland	people	1	2021-12-21	2021-12-21
+John Cline	people	1	2023-08-31	2023-08-31
+John Crites II	people	1	2023-03-06	2023-03-06
+John Cruden	people	1	2020-09-17	2020-09-17
+John Fetterman	people	1	2026-01-13	2026-01-13
+John Forbes	people	1	2021-03-03	2021-03-03
+John Henry Powe	people	1	2022-09-01	2022-09-01
+John Hott	people	1	2023-03-06	2023-03-06
+John Kelly	people	1	2021-03-08	2021-03-08
+John Morgan	people	1	2023-12-01	2023-12-01
+John Mura	people	1	2021-12-12	2021-12-12
+John Powe	people	1	2022-09-01	2022-09-01
+John R. Kelly	people	1	2026-07-09	2026-07-09
+John Skaggs	people	1	2024-03-05	2024-03-05
+John Sutherland	people	1	2023-04-26	2023-04-26
+John Templon	people	1	2023-04-26	2023-04-26
+Jonathan Fowler	people	1	2024-01-08	2024-01-08
+Jordan Barab	people	1	2026-05-30	2026-05-30
+Jordan Damron	people	1	2022-09-01	2022-09-01
+Jordon Mounts	people	1	2025-10-29	2025-10-29
+Jose Fuentes	people	1	2024-03-05	2024-03-05
+Joseph Biden	people	1	2023-12-01	2023-12-01
+Joseph Fox	people	1	2023-04-26	2023-04-26
+Joseph Goodwin	people	1	2025-05-07	2025-05-07
+Josh Macey	people	1	2023-04-26	2023-04-26
+Joshua	people	1	2023-04-26	2023-04-26
+Joshua A. Bickel	people	1	2026-09-19	2026-09-19
+Joshua Billiter	people	1	2024-04-17	2024-04-17
+Julia Powe	people	1	2022-09-01	2022-09-01
+Julie Su	people	1	2024-04-16	2024-04-16
+June	people	1	2022-10-11	2022-10-11
+Junior Walk	people	1	2024-06-30	2024-06-30
+Kate Mullens	people	1	2023-07-02	2023-07-02
+Katherine Johnson	people	1	2021-12-21	2021-12-21
+Kathy Ferguson	people	1	2021-12-21	2021-12-21
+Katie Myers	people	1	2022-09-06	2022-09-06
+Katy Lewis	people	1	2024-06-06	2024-06-06
+Kelly Moore	people	1	2026-05-30	2026-05-30
+Kelly Offner	people	1	2024-04-17	2024-04-17
+Kera Allietta	people	1	2026-04-14	2026-04-14
+Kevin McArdle	people	1	2020-12-08	2020-12-08
+Kevin Zedack	people	1	2026-01-13	2026-01-13
+Kirsten Almberg	people	1	2023-08-31	2023-08-31
+Kyra Wilson	people	1	2025-11-25	2025-11-25
+Lacy Dutton	people	1	2026-08-05	2026-08-05
+Lamar Mabry	people	1	2022-09-01	2022-09-01
+Larry Rowe	people	1	2024-02-02	2024-02-02
+Laura Chapman	people	1	2026-04-14	2026-04-14
+Lena Seward	people	1	2023-04-26	2023-04-26
+LeRoy	people	1	2022-10-11	2022-10-11
+Lisa Davis	people	1	2024-04-17	2024-04-17
+Lisa Emery	people	1	2023-08-31	2023-08-31
+Lisa Evans	people	1	2021-12-12	2021-12-12
+Lori Siburt	people	1	2025-02-04	2025-02-04
+Lucia Valentine	people	1	2025-02-25	2025-02-25
+Lucy Walker	people	1	2023-04-26	2023-04-26
+Marcy Freeman	people	1	2026-08-05	2026-08-05
+Marcy Martinez	people	1	2023-08-31	2023-08-31
+Maria Russo	people	1	2025-05-07	2025-05-07
+Mark	people	1	2024-04-17	2024-04-17
+Mary Anne Alvin	people	1	2022-04-04	2022-04-04
+Mary Catherine Tuckwiller	people	1	2021-03-03	2021-03-03
+Maryclaire Akers	people	1	2024-11-19	2024-11-19
+Matt	people	1	2024-03-05	2024-03-05
+Matt Maielli	people	1	2024-03-05	2024-03-05
+Matt McKinney	people	1	2023-08-11	2023-08-11
+Matthew Tejada	people	1	2021-12-21	2021-12-21
+Max	people	1	2021-12-12	2021-12-12
+Melissa Judy	people	1	2024-06-06	2024-06-06
+Melissa Nestor	people	1	2023-07-02	2023-07-02
+Melissa Ostroff	people	1	2024-03-05	2024-03-05
+Michael Becher	people	1	2023-12-01	2023-12-01
+Michael Hansen	people	1	2022-09-01	2022-09-01
+Michael Hendryx	people	1	2022-10-11	2022-10-11
+Michell	people	1	2022-10-11	2022-10-11
+Michelle Allen	people	1	2022-09-06	2022-09-06
+Michelle Roach	people	1	2023-09-06	2023-09-06
+Mike	people	1	2024-04-17	2024-04-17
+Mike Carey	people	1	2020-09-17	2020-09-17
+Mike King	people	1	2025-02-25	2025-02-25
+Mike Palmer	people	1	2026-04-14	2026-04-14
+Mike Pushkin	people	1	2022-04-04	2022-04-04
+Mike Rodgers	people	1	2021-03-03	2021-03-03
+Mitch Carmichael	people	1	2026-07-09	2026-07-09
+Moisés Saravia	people	1	2024-06-06	2024-06-06
+Monica Unseld	people	1	2021-12-21	2021-12-21
+Mustafa Ali	people	1	2021-12-21	2021-12-21
+Natalie Cox	people	1	2020-12-08	2020-12-08
+Neil Gormley	people	1	2021-12-22	2021-12-22
+Niamh Coomey	people	1	2026-04-14	2026-04-14
+Nickie Mitchell	people	1	2025-02-04	2025-02-04
+Nicolas Zegre	people	1	2024-08-08	2024-08-08
+Nina Mast	people	1	2026-05-17	2026-05-17
+Norma Heim	people	1	2025-11-25	2025-11-25
+Oliver Robinson	people	1	2022-09-01	2022-09-01
+Oscar	people	1	2021-12-12	2021-12-12
+Otis	people	1	2026-02-17	2026-02-17
+Pablo Willis	people	1	2020-12-04	2020-12-04
+Pansy Keene	people	1	2024-03-25	2024-03-25
+Patricia Hoops	people	1	2023-04-26	2023-04-26
+Patricia Johnson	people	1	2023-04-26	2023-04-26
+Paul Calamita	people	1	2023-08-11	2023-08-11
+Paul Espenan	people	1	2024-02-09	2024-02-09
+Paul Mullens	people	1	2023-07-02	2023-07-02
+Paul Ziemkiewicz	people	1	2022-04-04	2022-04-04
+Peggy Barb	people	1	2024-08-08	2024-08-08
+Peggy Dickens	people	1	2023-08-31	2023-08-31
+Peggy Sebulsky	people	1	2021-12-22	2021-12-22
+Penny Ferrell	people	1	2022-10-11	2022-10-11
+Peyton Levi	people	1	2025-11-25	2025-11-25
+Phyllis Cole	people	1	2023-03-06	2023-03-06
+Piper	people	1	2024-03-05	2024-03-05
+Piper Vargas	people	1	2021-12-12	2021-12-12
+President Barack Obama	people	1	2026-05-30	2026-05-30
+President Biden	people	1	2021-12-12	2021-12-12
+President Trump	people	1	2026-05-30	2026-05-30
+Queen	people	1	2022-09-01	2022-09-01
+Quenton King	people	1	2021-12-21	2021-12-21
+Quinn Glabicki	people	1	2024-03-05	2024-03-05
+Rachel Cleetus	people	1	2023-07-02	2023-07-02
+Randall Woodfin	people	1	2022-09-01	2022-09-01
+Randy Walls	people	1	2024-08-08	2024-08-08
+Ray Perry	people	1	2025-10-29	2025-10-29
+Rebecca McPhail	people	1	2026-03-04	2026-03-04
+Regina Henry	people	1	2024-03-05	2024-03-05
+Ric Cavender	people	1	2023-08-11	2023-08-11
+Richard Altizer	people	1	2024-03-25	2024-03-25
+Richard Hall	people	1	2022-09-06	2022-09-06
+Richie Robb	people	1	2021-12-21	2021-12-21
+Rick Engler	people	1	2026-05-30	2026-05-30
+Rick Honaker	people	1	2022-04-04	2022-04-04
+Riley Keaton	people	1	2022-04-04	2022-04-04
+Rob Rice	people	1	2023-12-01	2023-12-01
+Robert Bilott	people	1	2023-05-02	2023-05-02
+Robert Bullard	people	1	2021-12-21	2021-12-21
+Robert Fowler	people	1	2022-09-01	2022-09-01
+Robert Hyde	people	1	2023-03-06	2023-03-06
+Robert Martin	people	1	2022-09-06	2022-09-06
+Robin Fox	people	1	2024-04-17	2024-04-17
+Roger Gregory	people	1	2020-12-08	2020-12-08
+Roosevelt Neal	people	1	2023-08-31	2023-08-31
+Roxy Todd	people	1	2022-06-21	2022-06-21
+Roy Hoops	people	1	2023-04-26	2023-04-26
+Roy Keith	people	1	2023-08-31	2023-08-31
+Ruby	people	1	2022-09-01	2022-09-01
+Ryan Driskell Tate	people	1	2023-07-02	2023-07-02
+Sarah Hall	people	1	2026-04-14	2026-04-14
+Sarah Stokes	people	1	2023-09-01	2023-09-01
+Scott	people	1	2024-03-05	2024-03-05
+Scott James	people	1	2021-12-21	2021-12-21
+Scott Masterson	people	1	2024-11-19	2024-11-19
+Sen. Chris Rose	people	1	2026-03-04	2026-03-04
+Sen. Joey Garcia	people	1	2026-03-04	2026-03-04
+Sen. Mike Woelfel	people	1	2026-03-04	2026-03-04
+Sen. Randy Smith	people	1	2024-02-07	2024-02-07
+Sen. Shelley Moore Capito	people	1	2026-05-30	2026-05-30
+Sharlon Ferrell	people	1	2022-10-11	2022-10-11
+Shawn Fluharty	people	1	2026-04-14	2026-04-14
+Shayla Powell	people	1	2023-09-01	2023-09-01
+Shelley Moore Capito	people	1	2021-12-21	2021-12-21
+Stan Meiburg	people	1	2022-09-01	2022-09-01
+Stephanie Thacker	people	1	2020-12-08	2020-12-08
+Steve Kastigar	people	1	2024-04-17	2024-04-17
+Steve Owens	people	1	2026-08-13	2026-08-13
+Steve Ruby	people	1	2023-09-01	2023-09-01
+Steven Schafrik	people	1	2022-11-30	2022-11-30
+Sue Davis	people	1	2021-12-21	2021-12-21
+Susan Knibiehly	people	1	2024-06-06	2024-06-06
+Susan Polis	people	1	2022-09-06	2022-09-06
+Susan Skiles Luke	people	1	2021-12-21	2021-12-21
+Susie Webster	people	1	2024-06-06	2024-06-06
+Ta-Yare Meade	people	1	2024-06-06	2024-06-06
+Tammy	people	1	2023-05-02	2023-05-02
+Tammy Foley	people	1	2023-07-02	2023-07-02
+Tatiana	people	1	2024-06-06	2024-06-06
+Tereasa West	people	1	2025-09-10	2025-09-10
+Terri Sypolt	people	1	2021-03-08	2021-03-08
+Terry Lilly	people	1	2023-08-31	2023-08-31
+Thad Epps	people	1	2021-12-21	2021-12-21
+Theophilus Eugene “Bull” Connor	people	1	2022-09-01	2022-09-01
+Thomas	people	1	2021-03-03	2021-03-03
+Thomas E. Johnston	people	1	2026-06-26	2026-06-26
+Tim Balthis	people	1	2026-08-05	2026-08-05
+Tim Carr	people	1	2023-07-02	2023-07-02
+Tim Trudell	people	1	2021-12-12	2021-12-12
+Tina	people	1	2025-09-10	2025-09-10
+Tina Christian	people	1	2024-03-25	2024-03-25
+Toby Rice	people	1	2024-03-05	2024-03-05
+Todd Tetrick	people	1	2025-09-18	2025-09-18
+Tom Bevill	people	1	2021-12-12	2021-12-12
+Tom Clarke	people	1	2022-09-01	2022-09-01
+Tom Powell	people	1	2025-10-29	2025-10-29
+Tom Siccama	people	1	2021-12-12	2021-12-12
+Tomm Sprick	people	1	2024-06-30	2024-06-30
+Tonya Shuler	people	1	2024-04-17	2024-04-17
+Tracy Neece	people	1	2021-12-12	2021-12-12
+Trina Hollabaugh	people	1	2024-03-05	2024-03-05
+Trump	people	1	2026-08-05	2026-08-05
+Tyler Cherry	people	1	2022-10-11	2022-10-11
+Tyler Dedrick	people	1	2023-09-05	2023-09-05
+Valerie Baron	people	1	2025-02-04	2025-02-04
+Vanessa Carr	people	1	2023-07-02	2023-07-02
+Vernon Haltom	people	1	2023-12-01	2023-12-01
+Vivian Stockman	people	1	2020-09-17	2020-09-17
+Von	people	1	2022-10-11	2022-10-11
+W. David Lewis	people	1	2022-09-01	2022-09-01
+Wanda Heard	people	1	2022-09-01	2022-09-01
+Warne	people	1	2021-12-21	2021-12-21
+Warren Anderson	people	1	2021-12-21	2021-12-21
+Wes Addington	people	1	2022-06-21	2022-06-21
+William Ihlenfeld	people	1	2021-03-08	2021-03-08
+Willie Dodson	people	1	2024-06-30	2024-06-30
+Wilma Subra	people	1	2022-09-01	2022-09-01
+Xi Jinping	people	1	2021-12-12	2021-12-12
+Adirondacks	places	1	2021-12-12	2021-12-12
+Afton, North Carolina	places	1	2021-12-21	2021-12-21
+Alaska	places	1	2021-12-12	2021-12-12
+Alaskan	places	1	2024-03-05	2024-03-05
+America	places	1	2026-04-29	2026-04-29
+Appalachian Basin	places	1	2024-03-05	2024-03-05
+Appalachian coalfields	places	1	2020-09-17	2020-09-17
+Appalachian states	places	1	2022-09-01	2022-09-01
+Arnett	places	1	2024-06-30	2024-06-30
+Australia	places	1	2021-12-12	2021-12-12
+Barbour County	places	1	2023-07-02	2023-07-02
+Barboursville	places	1	2026-04-29	2026-04-29
+Beaver	places	1	2023-08-31	2023-08-31
+Bhopal, India	places	1	2021-12-21	2021-12-21
+Birmingham’s north side	places	1	2023-09-01	2023-09-01
+Blackwater Falls	places	1	2025-11-25	2025-11-25
+Boone	places	1	2022-04-04	2022-04-04
+Boone County	places	1	2022-10-11	2022-10-11
+Boston	places	1	2021-12-12	2021-12-12
+Braxton	places	1	2022-09-06	2022-09-06
+Brazil	places	1	2023-07-02	2023-07-02
+Cabin Creek	places	1	2022-06-21	2022-06-21
+California	places	1	2022-04-04	2022-04-04
+Canaan Valley	places	1	2025-11-25	2025-11-25
+Cancer Alley	places	1	2024-11-25	2024-11-25
+Cape Hatteras	places	1	2024-03-05	2024-03-05
+Caribbean	places	1	2024-06-05	2024-06-05
+Carolina del Norte	places	1	2024-06-06	2024-06-06
+Carolina del Sur	places	1	2024-06-05	2024-06-05
+Center Point	places	1	2022-09-01	2022-09-01
+central Appalachian	places	1	2022-10-11	2022-10-11
+Cheat River	places	1	2026-01-13	2026-01-13
+Chester Road	places	1	2023-08-11	2023-08-11
+Chicago	places	1	2022-06-21	2022-06-21
+Clarksburg	places	1	2025-02-04	2025-02-04
+Clay	places	1	2021-03-08	2021-03-08
+Clay County	places	1	2025-03-20	2025-03-20
+Clendenin	places	1	2025-10-29	2025-10-29
+Coal River	places	1	2023-12-01	2023-12-01
+Coal River Valley	places	1	2024-06-30	2024-06-30
+Coal Run Village, Kentucky	places	1	2026-08-05	2026-08-05
+Collegeville	places	1	2022-09-01	2022-09-01
+Comfort	places	1	2024-06-30	2024-06-30
+D.C.	places	1	2025-05-13	2025-05-13
+Delbarton	places	1	2025-10-29	2025-10-29
+Doddridge County	places	1	2023-10-20	2023-10-20
+Dominican Republic	places	1	2023-04-26	2023-04-26
+Dry Run stream	places	1	2025-03-04	2025-03-04
+East Africa	places	1	2024-06-05	2024-06-05
+Eastern and Northern Panhandles	places	1	2025-05-07	2025-05-07
+Eastern and Southern Europe	places	1	2024-08-30	2024-08-30
+Eastern Kanawha County	places	1	2023-09-06	2023-09-06
+Eastern Pennsylvania	places	1	2026-01-13	2026-01-13
+Eden, North Carolina	places	1	2021-12-12	2021-12-12
+Edgewood	places	1	2023-08-11	2023-08-11
+Ethiopia	places	1	2024-06-05	2024-06-05
+Etiopía	places	1	2024-06-05	2024-06-05
+Fayette	places	1	2022-09-06	2022-09-06
+Fleming-Neon	places	1	2022-09-06	2022-09-06
+Florida	places	1	2021-12-12	2021-12-12
+Follensbee	places	1	2024-06-30	2024-06-30
+Friendly	places	1	2024-04-17	2024-04-17
+Germany	places	1	2021-12-12	2021-12-12
+Glasgow	places	1	2021-12-12	2021-12-12
+Grant County	places	1	2022-04-04	2022-04-04
+Greenbrier	places	1	2022-09-06	2022-09-06
+Greene counties	places	1	2024-03-05	2024-03-05
+Guyandotte River	places	1	2024-03-25	2024-03-25
+Haiti	places	1	2024-06-05	2024-06-05
+Haití	places	1	2024-06-05	2024-06-05
+Hampshire	places	1	2024-06-06	2024-06-06
+Hampshire County	places	1	2024-08-08	2024-08-08
+Harlan County	places	1	2023-04-26	2023-04-26
+Harlem	places	1	2021-12-21	2021-12-21
+HAROLD, Ky.	places	1	2021-12-12	2021-12-12
+Haysi, Virginia	places	1	2026-08-05	2026-08-05
+Hundred	places	1	2025-10-29	2025-10-29
+Huntington	places	1	2023-04-26	2023-04-26
+JACKSON COUNTY	places	1	2023-09-06	2023-09-06
+Juliette, Georgia	places	1	2022-09-01	2022-09-01
+Kanawha and Coal River Valleys	places	1	2025-02-25	2025-02-25
+Kanawha counties	places	1	2026-07-09	2026-07-09
+Kegley	places	1	2023-08-31	2023-08-31
+Knob Fork	places	1	2024-03-05	2024-03-05
+Knoxville	places	1	2021-12-12	2021-12-12
+Kuwait	places	1	2023-07-02	2023-07-02
+Letcher County	places	1	2022-09-06	2022-09-06
+Lewisburg	places	1	2021-03-03	2021-03-03
+Lexington	places	1	2023-04-26	2023-04-26
+Lincoln	places	1	2023-03-06	2023-03-06
+Lindytown	places	1	2026-11-13	2026-11-13
+Louisville, Kentucky	places	1	2021-12-21	2021-12-21
+Lubeck	places	1	2025-05-07	2025-05-07
+Marcellus Shale	places	1	2020-12-08	2020-12-08
+Marlinton	places	1	2025-10-29	2025-10-29
+Marshall County	places	1	2021-12-22	2021-12-22
+Maryland	places	1	2022-04-04	2022-04-04
+Mason	places	1	2025-11-25	2025-11-25
+Mathias	places	1	2024-08-08	2024-08-08
+McDowell	places	1	2022-09-06	2022-09-06
+McDowell counties	places	1	2022-04-04	2022-04-04
+Mercer	places	1	2022-09-06	2022-09-06
+Mercer County	places	1	2023-08-31	2023-08-31
+Mexico	places	1	2024-06-05	2024-06-05
+Michigan	places	1	2021-12-12	2021-12-12
+Millwood	places	1	2023-09-06	2023-09-06
+Milton	places	1	2023-04-26	2023-04-26
+Mineral	places	1	2022-04-04	2022-04-04
+Mingo	places	1	2022-09-06	2022-09-06
+Mingo counties	places	1	2025-11-25	2025-11-25
+Mississippi	places	1	2024-06-06	2024-06-06
+Missouri	places	1	2021-12-12	2021-12-12
+Monongalia County	places	1	2025-02-04	2025-02-04
+montañas Allegheny	places	1	2024-06-05	2024-06-05
+Montgomery	places	1	2025-02-25	2025-02-25
+MOOREFIELD	places	1	2024-06-06	2024-06-06
+Morgantown, West Virginia	places	1	2026-08-05	2026-08-05
+Moundsville	places	1	2024-03-05	2024-03-05
+MOUNDSVILLE	places	1	2021-12-22	2021-12-22
+Mount Hope	places	1	2023-04-26	2023-04-26
+Mountain State	places	1	2024-03-05	2024-03-05
+Murray Acres, New Mexico	places	1	2022-09-01	2022-09-01
+Murraysville	places	1	2023-05-02	2023-05-02
+Myrtle Beach	places	1	2023-04-26	2023-04-26
+México	places	1	2024-06-05	2024-06-05
+New England	places	1	2021-12-12	2021-12-12
+New Hampshire	places	1	2021-12-12	2021-12-12
+New Martinsville	places	1	2024-03-05	2024-03-05
+New River Gorge	places	1	2020-09-17	2020-09-17
+New York City	places	1	2021-12-12	2021-12-12
+Nicholas	places	1	2022-09-06	2022-09-06
+Nickelsville	places	1	2022-11-30	2022-11-30
+Northern Appalachia	places	1	2024-03-05	2024-03-05
+Northern New York	places	1	2021-12-12	2021-12-12
+Norton, Virginia	places	1	2026-08-05	2026-08-05
+Oak Hill	places	1	2023-08-31	2023-08-31
+Ohio County	places	1	2025-10-29	2025-10-29
+Olyphant	places	1	2021-12-12	2021-12-12
+ORGAS	places	1	2022-10-11	2022-10-11
+Orlando	places	1	2021-12-12	2021-12-12
+Orlando, Florida	places	1	2021-12-12	2021-12-12
+PADEN CITY	places	1	2024-04-17	2024-04-17
+Pendleton	places	1	2024-06-06	2024-06-06
+Peru	places	1	2024-06-05	2024-06-05
+Perú	places	1	2024-06-05	2024-06-05
+Phelps	places	1	2023-04-26	2023-04-26
+Philadelphia	places	1	2021-12-12	2021-12-12
+Philippi	places	1	2023-07-02	2023-07-02
+PINEVILLE	places	1	2024-03-25	2024-03-25
+Pittsburgh region	places	1	2024-03-05	2024-03-05
+Pittsylvania County	places	1	2020-12-08	2020-12-08
+Pocahontas County	places	1	2025-10-29	2025-10-29
+Potomac	places	1	2024-06-06	2024-06-06
+Powder River Basin	places	1	2023-04-26	2023-04-26
+Rainelle	places	1	2025-10-29	2025-10-29
+Red Mountain	places	1	2022-09-01	2022-09-01
+Ritchie	places	1	2023-10-20	2023-10-20
+Roane	places	1	2022-04-04	2022-04-04
+Roanoke	places	1	2021-03-12	2021-03-12
+Roney’s Point	places	1	2026-04-14	2026-04-14
+Russia	places	1	2023-04-26	2023-04-26
+Río Potomac	places	1	2024-06-05	2024-06-05
+Scranton	places	1	2021-12-12	2021-12-12
+Shady Spring	places	1	2025-02-04	2025-02-04
+Sophia	places	1	2026-02-17	2026-02-17
+Southeast Asia	places	1	2024-06-05	2024-06-05
+southern part of West Virginia	places	1	2026-02-17	2026-02-17
+Southern West Virginia	places	1	2023-08-31	2023-08-31
+southwest Virginia	places	1	2023-08-31	2023-08-31
+Southwestern Pennsylvania	places	1	2024-03-05	2024-03-05
+southwestern Virginia	places	1	2026-08-05	2026-08-05
+St. Albans	places	1	2021-12-21	2021-12-21
+St. Louis	places	1	2023-07-02	2023-07-02
+Swoyersville	places	1	2021-12-12	2021-12-12
+Sylvester	places	1	2021-12-21	2021-12-21
+Taylor County	places	1	2023-07-02	2023-07-02
+Thornton	places	1	2023-07-02	2023-07-02
+Tug Fork River	places	1	2020-12-04	2020-12-04
+Tyler	places	1	2023-10-20	2023-10-20
+U.S. Treasury	places	1	2020-09-17	2020-09-17
+Ukraine	places	1	2024-03-05	2024-03-05
+Vienna	places	1	2025-05-07	2025-05-07
+Wallins Creek	places	1	2023-04-26	2023-04-26
+Wardensville	places	1	2024-08-08	2024-08-08
+Washington	places	1	2024-03-05	2024-03-05
+Washington, D.C.	places	1	2021-12-21	2021-12-21
+Wayne County	places	1	2025-11-25	2025-11-25
+West Union	places	1	2023-10-20	2023-10-20
+western Pennsylvania	places	1	2026-01-13	2026-01-13
+Wetzel County	places	1	2020-12-08	2020-12-08
+Whitesburg, Kentucky	places	1	2021-12-12	2021-12-12
+Woodstock, New Hampshire	places	1	2021-12-12	2021-12-12
+Wright Fork creek	places	1	2022-09-06	2022-09-06
+Wyoming Valley	places	1	2021-12-12	2021-12-12
