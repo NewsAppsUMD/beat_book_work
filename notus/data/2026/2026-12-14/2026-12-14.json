@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "entry_count": 4,
+  "entry_count": 5,
   "entries": [
     {
       "title": "Sonny Styles May Already Be the Commanders’ Best Player",
@@ -45,7 +45,18 @@
       "author": "Igor Bobic, Oriana González",
       "id": "https://www.washingtonsun.com/the-stakeout/the-stakeout-war-on-christmas",
       "tags": []
+    },
+    {
+      "title": "Judge Dismisses Latest Charges Against James Comey",
+      "link": "https://www.washingtonsun.com/legal/judge-dismisses-charges-james-comey",
+      "published": "Mon, 14 Dec 2026 20:57:09 GMT",
+      "published_parsed": "2026-12-14T20:57:09",
+      "summary": "This was the third attempt by the Justice Department to bring charges against the former FBI director.",
+      "content": "<figure><img alt=\"Justice Department Comey\" src=\"https://static.washingtonsun.com/dims4/default/055ad23/2147483647/strip/false/crop/1023x682+1+0/resize/1872x1248!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fec%2F5c%2F8f35f8814fcc90a6578176618bb0%2Fap26299802807324.jpg\" /><figcaption>A judge sided with former FBI Director James Comey in his effort to get the case dismissed. (Alex Brandon/AP)</figcaption></figure>A federal judge has thrown out charges against former FBI Director James Comey, ruling that Justice Department prosecutors missed statute of limitations deadlines to bring criminal leak accusations against Comey to the courts.<br /><br /><i>This is a breaking news story and will be updated.</i>",
+      "author": "Gavin J. Quinton",
+      "id": "https://www.washingtonsun.com/legal/judge-dismisses-charges-james-comey",
+      "tags": []
     }
   ],
-  "last_updated": "2026-12-14T18:06:02.234512"
+  "last_updated": "2026-12-14T21:04:43.801296"
 }
