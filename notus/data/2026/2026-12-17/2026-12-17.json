@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "entry_count": 4,
+  "entry_count": 5,
   "entries": [
     {
       "title": "Former Air Force Secretary Sues Trump for Revoking His Security Clearance",
@@ -45,7 +45,18 @@
       "author": "Martin Austermuhle, Zara Norman",
       "id": "https://www.washingtonsun.com/metro-newsletter/fare-play",
       "tags": []
+    },
+    {
+      "title": "Lutnick Says He Expects Alice Huang to Be Indicted 'Very Soon'",
+      "link": "https://www.washingtonsun.com/whitehouse/howard-lutnick-nvidia-chips-alice-huang-jensen-huang",
+      "published": "Thu, 17 Dec 2026 14:48:53 GMT",
+      "published_parsed": "2026-12-17T14:48:53",
+      "summary": "The commerce secretary made the prediction at a Senate hearing where Republicans and Democrats pressed him on how Nvidia chips reached China.",
+      "content": "<figure><img alt=\"Commerce Secretary Howard Lutnick appears before the Senate Banking Committee \" src=\"https://static.washingtonsun.com/dims4/default/e4ce2f3/2147483647/strip/false/crop/8640x5760+0+0/resize/1872x1248!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2F86%2F04%2F8e54cdbb41e79b20f566b8383450%2Fnvidia-congress-lutnick-26351530005650.jpg\" /><figcaption>Senators pressed Commerce Secretary Howard Lutnick on how his agency handled export controls.&nbsp;(Mark Schiefelbein/AP)</figcaption></figure>Commerce Secretary Howard Lutnick said Thursday that he expects former Megaspeed executive Alice Huang and her husband, Kang Wei, “to be eventually, and I think very soon, indicted.”<br /><br />Alice Huang ran Megaspeed, the Singapore cloud computing company at the center of the Nvidia chip-smuggling allegations, and had an affair with Nvidia CEO Jensen Huang (no relation). U.S. officials suspect she has ties to Chinese intelligence.<br /><br />Lutnick offered the prediction unprompted within minutes of his appearance before the Senate Banking Committee, where he is facing tough questioning on the department’s handling of export controls.<br /><br /><i>This story is breaking and will be updated.</i>",
+      "author": "Ayah Ali-Ahmad, Jade Lozada",
+      "id": "https://www.washingtonsun.com/whitehouse/howard-lutnick-nvidia-chips-alice-huang-jensen-huang",
+      "tags": []
     }
   ],
-  "last_updated": "2026-12-17T12:05:03.462273"
+  "last_updated": "2026-12-17T15:04:02.588721"
 }
