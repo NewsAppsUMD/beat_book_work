@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "entry_count": 3,
+  "entry_count": 4,
   "entries": [
     {
       "title": "Trump Says He’ll Meet Next Year With Kim Jong Un",
@@ -34,7 +34,18 @@
       "author": "Elena Schneider",
       "id": "https://www.washingtonsun.com/campaigns/democratic-2028-primary-launch-quiet",
       "tags": []
+    },
+    {
+      "title": "Supreme Court Walled Off Its Staff From the DOJ’s Dobbs Leak Investigation",
+      "link": "https://www.washingtonsun.com/legal/supreme-court-doj-dobbs-leak-investigation",
+      "published": "Sat, 19 Dec 2026 17:46:23 GMT",
+      "published_parsed": "2026-12-19T17:46:23",
+      "summary": "The court in October sought to limit what federal prosecutors could ask staff as part of the government’s probe, The New York Times reported.",
+      "content": "<figure><img alt=\"Abortion protesters in front of the Supreme Court.\" src=\"https://static.washingtonsun.com/dims4/default/9c273ac/2147483647/strip/false/crop/5650x3767+0+0/resize/1872x1248!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa9%2F93%2F3fc3757444dc8da8389675ec906c%2Fcongress-abortion-23175784111486.jpg\" /><figcaption>Jacquelyn Martin/AP</figcaption></figure>The Supreme Court attempted to shield rank-and-file employees from the Justice Department’s investigation into how the court’s Dobbs decision was leaked to the press four years ago.<br /><br />The department sent a memo to federal prosecutors in October that legally barred clerks and other court employees from speaking with investigators regarding the Dobbs v. Jackson Women’s Health Organization case and other court matters, The New York Times first <a href=\"https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html?smid=nytcore-ios-share\" style=\"text-decoration: none;\" target=\"_blank\"><u>reported</u></a> Saturday.<br /><br />The memo, reviewed by the Times, asserted that anything involving the justices’ thought process, communications about how they reached their decision and their responses to the unprecedented leak are off-limits. Both sides had been negotiating the court’s terms of engagement for some time, and<b> </b>prosecutors reportedly have agreed not to ask about many issues pertaining to the case, the publication reported.<br /><br />The justices have hired their own lawyer, prominent D.C. attorney Beth Wilkinson, to represent them in the matter — an unheard-of step, the Times noted.<br /><br /><a href=\"https://www.washingtonsun.com/congress-newsletter-sign-up\" style=\"text-decoration: none;\" target=\"_blank\"><i><u>Sign up for The Stakeout, The Sun's Congress newsletter you actually want to read.&nbsp;</u></i></a><br /><br />The DOJ hopes to bring charges by this spring, the Times reported. The department has contacted current and former staff and is sending out subpoenas and attempting to interview others with knowledge of the situation.<br /><br />Politico first reported the draft decision on May 2, 2022<b>, </b>seven weeks before the court publicly released its ruling.<br /><br />Shortly after the leak, the court launched an internal investigation but was unable to determine the leaker’s identity, <a href=\"https://www.politico.com/news/2023/01/19/supreme-court-could-not-identify-who-shared-draft-abortion-opinion-00078602\" style=\"text-decoration: none;\" target=\"_blank\"><u>Politico reported</u> in January 2023.</a> At least 82 employees had access to electronic or hard copies of the draft opinion at some point, the court’s internal probe found. The court called the disclosure an “extraordinary betrayal of trust” in a joint statement.",
+      "author": "Michelle Del Rey",
+      "id": "https://www.washingtonsun.com/legal/supreme-court-doj-dobbs-leak-investigation",
+      "tags": []
     }
   ],
-  "last_updated": "2026-12-19T15:03:11.888872"
+  "last_updated": "2026-12-19T18:04:28.811354"
 }
