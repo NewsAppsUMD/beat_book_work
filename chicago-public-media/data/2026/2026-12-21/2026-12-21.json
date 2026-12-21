@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "entry_count": 10,
+  "entry_count": 11,
   "entries": [
     {
       "title": "Horoscope for Monday, December 21, 2026",
@@ -101,7 +101,17 @@
       "author": "Jon Seidel",
       "id": "https://chicago.suntimes.com/bearing-the-blitz/2026/12/21/operation-midway-blitz-ice-chicago-bovino-border-patrol-immigration",
       "tags": []
+    },
+    {
+      "title": "Teen boy fatally shot in South Chicago overnight",
+      "link": "https://chicago.suntimes.com/crime/2026/12/21/teen-boy-fatally-shot-in-south-chicago-overnight",
+      "published": "2026-12-21T06:32:25.81-06:00",
+      "published_parsed": "2026-12-21T12:32:25",
+      "summary": "<img alt=\"A teen boy was shot to death Dec. 21, 2026 in South Chicago. \" src=\"https://cst.brightspotcdn.com/dims4/default/aa86d22/2147483647/strip/true/crop/6123x4082+0+0/resize/840x560!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2F35%2F2469e26e43d09d8eed27d5f22449%2Fcfd-01-2.JPG\" />\n            \n            \n                <p>Three assailants opened fire at a teen boy, fatally shooting him early Monday in the South Chicago neighborhood. </p><p>The teen, believed to be 15 or 16 years old, was outside in the 2900 block of East 81st Street around 2:50 a.m. when a white car pulled up alongside him, and its four occupants jumped out, Chicago police said. </p><p>Three of the attackers were armed with guns and opened fire, striking the teen multiple times in the body, police said. He died at the scene. </p><p>The attackers then got back into the sedan and fled west on 81st Street, officials said. </p><p>No one was arrested.</p><p>Area 2 detectives were investigating. </p>",
+      "author": "Sun-Times Wire",
+      "id": "https://chicago.suntimes.com/crime/2026/12/21/teen-boy-fatally-shot-in-south-chicago-overnight",
+      "tags": []
     }
   ],
-  "last_updated": "2026-12-21T12:06:11.101307"
+  "last_updated": "2026-12-21T15:04:24.086985"
 }
