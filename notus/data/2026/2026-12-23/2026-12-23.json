@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "entry_count": 5,
+  "entry_count": 6,
   "entries": [
     {
       "title": "The U.S. Will Restore Brazilian Ambassador’s Visa After Months of Tensions",
@@ -56,7 +56,18 @@
       "author": "The Associated Press",
       "id": "https://www.washingtonsun.com/immigration/dhs-fires-ice-agent-fatal-shot-johan-sebastian-duran-maine",
       "tags": []
+    },
+    {
+      "title": "Library of Congress Fired Contractor Who Fed ‘Sensitive Materials’ to a Banned AI Site",
+      "link": "https://www.washingtonsun.com/legal/library-of-congress-ai-contractor-fired",
+      "published": "Wed, 23 Dec 2026 20:40:57 GMT",
+      "published_parsed": "2026-12-23T20:40:57",
+      "summary": "The D.C. Attorney’s Office declined to prosecute the incident.",
+      "content": "<figure><img alt=\"LibraryOfCongress\" src=\"https://static.washingtonsun.com/dims4/default/b8f6638/2147483647/strip/false/crop/4842x3228+88+0/resize/1872x1248!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2F07%2F0f%2Fe56ac6064f418b73b0f02489e269%2Fap19086657776961.jpg\" /><figcaption>The main reading room at the Library of Congress. (Bill Clark/CQ Roll Call via AP)</figcaption></figure>The Library of Congress fired a federal contractor for allegedly mishandling sensitive government information by feeding it to an artificial intelligence program earlier this year.<br /><br />In a <a href=\"https://static.washingtonsun.com/65/36/40141b5444d89827b0ad031565c9/screenshot-2026-12-23-at-11-52-32-am.png\" style=\"text-decoration: none;\" target=\"_blank\"><u>report</u></a> to Congress covering April through September, the library’s Office of Inspector General said it had “received an allegation that a contractor may have inappropriately loaded sensitive government information onto a commercial AI platform without an authorization to operate.”<br /><br />The library’s investigation “determined that the contractor did use a prohibited site to upload sensitive materials.”<br /><br />The contractor, whose identity was not disclosed in the report, was immediately terminated from their position and was referred to the U.S. Attorney's Office for Washington D.C. for prosecution.<br /><br />The U.S. Attorney's Office declined to prosecute the case, and the Library of Congress closed the investigation. Neither returned requests for comment. The report did not specify which AI program was used.<br /><br />The Library of Congress is responsible for the Congressional Research Service, which prepares confidential analysis for lawmakers in addition to its public reports and maintains other classified materials and has operated the Copyright Office. Earlier this month, President Donald Trump signed a bill that <a href=\"https://www.reuters.com/legal/government/what-does-trumps-new-power-over-copyright-office-mean-ai-2026-12-16/\" style=\"text-decoration: none;\" target=\"_blank\"><u>separated</u></a> the Copyright Office from the library.<br /><br />The inspector general's <a href=\"https://www.loc.gov/static/portals/about/office-of-the-inspector-general/oversight-plan/documents/LOC_OIG_FY_2027_OA_Oversight-Plan.pdf\" style=\"text-decoration: none;\" target=\"_blank\"><u>plan</u></a> for fiscal 2027’s describes an Artificial Intelligence Governance Maturity plan to evaluate “governance and program maturity of the Library’s artificial intelligence activities.”<br /><br />“The Library has been researching and experimenting with artificial intelligence and machine learning, focusing on ethical uses of these technologies, and addressing the challenges of their adoption in library and cultural memory organizations,” the report reads.",
+      "author": "Mark Alfred",
+      "id": "https://www.washingtonsun.com/legal/library-of-congress-ai-contractor-fired",
+      "tags": []
     }
   ],
-  "last_updated": "2026-12-23T18:04:50.094960"
+  "last_updated": "2026-12-23T21:04:01.459571"
 }
