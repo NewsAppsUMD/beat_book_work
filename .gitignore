@@ -214,3 +214,6 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Capital News Service archive and derived files (not for distribution)
+cns/
