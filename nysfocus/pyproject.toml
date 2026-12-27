@@ -1,0 +1,9 @@
+[project]
+name = "nysfocus"
+version = "0.1.0"
+description = "RSS scraper for New York Focus stories"
+requires-python = ">=3.12"
+dependencies = [
+    "feedparser>=6.0.12",
+    "requests>=2.32.5",
+]

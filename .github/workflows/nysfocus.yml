@@ -1,0 +1,43 @@
+name: New York Focus RSS
+
+on:
+  schedule:
+    # Once a day at 13:30 UTC (8:30/9:30am in New York)
+    - cron: '30 13 * * *'
+  workflow_dispatch:  # Allow manual triggering
+
+jobs:
+  parse-rss:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+        with:
+          version: "latest"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run New York Focus RSS parser
+        run: |
+          cd nysfocus
+          uv run rss_parser.py
+
+      - name: Commit and push changes
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add nysfocus/data/
+          git diff --staged --quiet && exit 0
+          git commit -m "Update New York Focus stories - $(date -u +'%Y-%m-%d %H:%M:%S UTC')"
+          git pull --rebase
+          git push
