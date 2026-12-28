@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "entry_count": 3,
+  "entry_count": 4,
   "entries": [
     {
       "title": "The Wizards Lose to the Cavs on the Road, 123-104",
@@ -34,7 +34,18 @@
       "author": "Ellie Fivas",
       "id": "https://www.washingtonsun.com/whitehouse/vice-president-jd-vance-airstrikes-cuba-response",
       "tags": []
+    },
+    {
+      "title": "More Than 45,000 D.C.-Area Customers Are Without Power Due to the Storm",
+      "link": "https://www.washingtonsun.com/metro/power-outages-noreaster-virginia-maryland-dc",
+      "published": "Mon, 28 Dec 2026 17:55:59 GMT",
+      "published_parsed": "2026-12-28T17:55:59",
+      "summary": "A powerful nor’easter has brought pouring rain and strong winds to the D.C. region and isn’t expected to ease up until later this week.",
+      "content": "<figure><img alt=\"Heavy rain DC\" src=\"https://static.washingtonsun.com/dims4/default/312a38c/2147483647/strip/false/crop/6551x4367+0+0/resize/1872x1248!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe4%2F18%2Feb9e67b8406c948ea52a808f0756%2Fap21090693037512.jpg\" /><figcaption>(Yuri Gripas/Sipa USA via AP Images)</figcaption></figure>Thousands of customers across Southern Maryland, Northern Virginia and D.C. were without power Monday morning after a strong nor’easter swept into the region, bringing heavy rain and gusty winds.<br /><br />As of noon Monday, more than 45,000 customers were affected by storm-related outages, according to outage maps published by <a href=\"https://secure.pepco.com/FaceBook/Pages/outagemap.aspx\" style=\"text-decoration: none;\" target=\"_blank\"><u>Pepco</u></a>, <a href=\"https://outagemap.dominionenergy.com/reports/d0745aad-b92a-4c4a-b65c-2951e26f12c9\" style=\"text-decoration: none;\" target=\"_blank\"><u>Dominion</u></a>, <a href=\"https://outagemap.smeco.coop/reports/b00c11f1-e3b8-4899-99cd-7a9bcbaaf6f7\" style=\"text-decoration: none;\" target=\"_blank\"><u>SMECO</u></a> and <a href=\"https://outages-mdwv.firstenergycorp.com/reports/f168325d-ae23-407f-8134-b18e1946bf41\" style=\"text-decoration: none;\" target=\"_blank\"><u>FirstEnergy</u></a>.<br /><br />Most reported outages came from Northern Virginia, where Dominion said 36,132 of its customers — more than a third of those served in the region — experienced an outage. In Fairfax County, 10,978 customers were without power. Arlington County reported 1,094, and Loudoun County had 427.<br /><br />A Dominion spokesperson told The Washington Sun in a statement on Monday that strong winds and heavy rainfall caused “significant damage” to power lines in its service area.<br /><br />“This will be a multi-day restoration effort as some areas have experienced severe damage, including broken utility poles and large trees down on wires, making some repairs complex and time-consuming,” the statement said.<br /><br />In Maryland, Pepco received 1,942 reports of storm-related outages in Montgomery County and 1,494 reports in Prince George’s County. FirstEnergy posted 1,093 outage reports from Montgomery County, and SMECO said 1,587 customers in Charles County were without power.<br /><br />D.C. customers were the least affected by the storm. Pepco said 1,097 customers reported outages. A Pepco spokesperson told The Sun that the higher number of outage reports in Montgomery County and Prince George’s County than in D.C. could be due to more tree branches down in those areas, while also noting that more power lines are stored underground in the District.<br /><br />SMECO and FirstEnergy did not respond to a request for comment.<br /><br /><a href=\"https://www.capitalweather.com/live/?live_target=dc-area-forecast-strong-noreaster-brings-heavy-rain-and-high-winds-today/#dc-area-forecast-strong-noreaster-brings-heavy-rain-and-high-winds-today\" style=\"text-decoration: none;\" target=\"_blank\"><u>Capital Weather</u></a> forecasts that the storm’s rain will ease off Monday night and that wind speeds will remain at 30 miles per hour but wane to 10 miles per hour as the week progresses.",
+      "author": "Justice Covert",
+      "id": "https://www.washingtonsun.com/metro/power-outages-noreaster-virginia-maryland-dc",
+      "tags": []
     }
   ],
-  "last_updated": "2026-12-28T15:04:43.640828"
+  "last_updated": "2026-12-28T18:04:45.193327"
 }
